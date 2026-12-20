@@ -1611,3 +1611,12 @@
 /* Header mail icon: the template hard-codes a black stroke, invisible on dark. */
 .dark-mode .humberg-menu svg path { stroke: #e9c46a; }
 .dark-mode .humberg-menu:hover svg path { stroke: #fff; }
+
+/* Hero portrait: frame matches the photo (1170x1282) so the whole photo shows, uncropped. */
+.full-image-sec .full-image-box.full-image-box--hero {
+    height: auto;
+    min-height: 0;
+    max-height: none;
+    aspect-ratio: 1170 / 1282;
+}
+.full-image-sec .full-image-box--hero img { object-fit: cover; object-position: 50% 50%; }
