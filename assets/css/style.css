@@ -3451,6 +3451,21 @@ strong {
         radial-gradient(60% 50% at 90% 48%, rgba(125, 65, 225, 0.4), transparent 70%),
         radial-gradient(65% 50% at 40% 100%, rgba(7, 160, 242, 0.38), transparent 70%);
 }
+.stack-marquee__group .stack-card:nth-child(19) { /* TypeScript: blue glow */
+    --base: #0a111d; --glow: rgba(49, 120, 198, 0.5);
+    --art-fill: radial-gradient(70% 55% at 20% 16%, rgba(49, 120, 198, 0.5), transparent 70%),
+        radial-gradient(60% 50% at 88% 90%, rgba(80, 160, 240, 0.3), transparent 70%);
+}
+.stack-marquee__group .stack-card:nth-child(20) { /* Next.js: graphite / silver glow */
+    --base: #0c0c0e; --glow: rgba(220, 220, 230, 0.35);
+    --art-fill: radial-gradient(70% 55% at 50% 40%, rgba(235, 235, 245, 0.22), transparent 70%);
+}
+.stack-marquee__group .stack-card:nth-child(21) { /* Gemini API: blue / purple / pink glow */
+    --base: #0d0b16; --glow: rgba(155, 114, 203, 0.5);
+    --art-fill: radial-gradient(65% 50% at 18% 16%, rgba(66, 133, 244, 0.42), transparent 70%),
+        radial-gradient(60% 50% at 88% 52%, rgba(155, 114, 203, 0.4), transparent 70%),
+        radial-gradient(65% 50% at 40% 100%, rgba(217, 101, 112, 0.34), transparent 70%);
+}
 @keyframes stackMarquee {
     0% {
         transform: translateX(0);

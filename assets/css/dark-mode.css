@@ -1354,7 +1354,8 @@
 .dark-mode .project-sec-night .project-cover-box .project-cover-index {
     position: absolute;
     top: 18px;
-    left: 18px;
+    right: 18px;
+    left: auto;
     z-index: 3;
     padding: 7px 12px;
     border-radius: 999px;
