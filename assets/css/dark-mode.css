@@ -1606,3 +1606,7 @@
         transition: none;
     }
 }
+
+/* Header mail icon: the template hard-codes a black stroke, invisible on dark. */
+.dark-mode .humberg-menu svg path { stroke: #e9c46a; }
+.dark-mode .humberg-menu:hover svg path { stroke: #fff; }
