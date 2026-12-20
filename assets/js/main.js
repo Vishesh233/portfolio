@@ -462,8 +462,8 @@ $(function () {
     const PROJECT_DEMO_URLS = {
         // /demo opens the role picker (Student / Librarian / Admin), no sign-in.
         'LibVerse: Smart Library Management System': 'https://lib-verse.vercel.app/demo',
-        'Mosaiq QR Studio': '',  // desktop app, no web demo — stays disabled "Soon"
-        'InterviewPilot': 'https://interview-pilot-ten.vercel.app/'
+        'Mosaiq QR Studio': 'https://mosaiq-qr-studio.vercel.app',  // download page (Microsoft Store app)
+        'InterviewPilot': 'https://interview-pilot-ten.vercel.app/demo'
     };
 
     function closeProjectDetail() {
