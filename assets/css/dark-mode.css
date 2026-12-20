@@ -1,0 +1,1608 @@
+
+
+/*  ===== Dark Mode =====  */
+.dark-mode .common-text-link {
+    color: #ffffff;
+}
+.dark-mode .common-text-link::before {
+    background: #ffffff;
+}
+.dark-mode .popup-menu-wrap,
+.dark-mode .theme-btn::before,
+.dark-mode {
+    background: #000;
+}
+.dark-mode .header-wrap {
+    border-bottom-color: #161616;
+}
+.dark-mode .theme-btn {
+    background: #ffffff;
+    color: #000;
+    border-color: #ffffff;
+}
+.section-header p,
+.dark-mode .header-wrap .header-local-time-box #coordinates,
+.dark-mode .header-wrap .header-local-time-box #realtime,
+.dark-mode .popup-menu-wrap .popup-menu-header .local-temperature #coordinates,
+.dark-mode .popup-menu-wrap .popup-menu-header .local-temperature #realtime,
+.dark-mode .popup-menu ul li a,
+.dark-mode .copyright #back-to-top, 
+.dark-mode .copyright p,
+.dark-mode .theme-btn:hover {
+    color: #ffffff;
+}
+.dark-mode .popup-menu-wrap .popup-menu-header .local-temperature #coordinates,
+.dark-mode .popup-menu-wrap .popup-menu-header .local-temperature #realtime {
+    font-weight: 600;
+}
+.dark-mode .hero-sec .hero-footer-wrap .hero-footer-right p,
+.dark-mode .header-wrap .header-local-time-box,
+.dark-mode .popup-menu-wrap .popup-menu-header .local-temperature {
+    color: rgba(255, 255, 255, 0.6);
+}
+.dark-mode .link-with-line::before,
+.dark-mode .humberg-menu span {
+    background: #ffffff;
+}
+.dark-mode .available-status {
+    color: rgba(255, 255, 255, 0.7);
+}
+.dark-mode .featured-card .content .date {
+    color: rgba(255, 255, 255, 0.75);
+    border-color: rgb(31, 31, 31);
+}
+.dark-mode .featured-card .content .subtitle {
+    color: rgb(148, 148, 148);
+}
+.dark-mode .experience-box p {
+    color: rgba(255, 255, 255, 0.5);
+}
+.dark-mode .faq-item .accordion-header button,
+.dark-mode .experience2-box .experience2-box-header,
+.dark-mode .motivation-sec .motivation-content p,
+.dark-mode .experience-box h4 > span:last-child,
+.dark-mode .about-bottom-content-wrap .about-bottom-content p,
+.dark-mode .section-header2 .title,
+.dark-mode .featured-card .content .title,
+.dark-mode .hero-sec .hero-footer-wrap .hero-footer-right a, 
+.dark-mode .hero-sec .hero-footer-wrap p,
+.dark-mode .social-links li a,
+.dark-mode h1, 
+.dark-mode h2, 
+.dark-mode h3, 
+.dark-mode h4, 
+.dark-mode h5, 
+.dark-mode h6, 
+.dark-mode strong {
+    color: #ffffff;
+}
+.landing-page .header-wrap .header-local-time-box .logo {
+    display: flex;
+    align-items: center;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 28px;
+    font-weight: 700;
+    font-family: var(--font_instrument);
+    letter-spacing: 0;
+    gap: 1px;
+}
+.dark-mode .experience-popup .experience-popup-content-wrap .close-experience-popup-btn, 
+.dark-mode .popup-menu-wrap .popup-menu-header .popup-menu-close-btn .icon {
+    background: none;
+    border: 1px solid rgb(29, 29, 29);
+}
+.landing-page .header-wrap .header-local-time-box .logo span {
+    font-size: 22px;
+}
+.dark-mode .social-links li a svg {
+    fill: #fff;
+}
+.dark-mode .header-wrap .theme-btn {
+    background: none;
+    color: #ffffff;
+}
+.dark-mode .header-wrap .theme-btn::before {
+    background: #fff;
+}
+.dark-mode .header-wrap .theme-btn:hover {
+    color: #000;
+}
+.dark-mode .featured-card {
+    border-color: rgb(31, 31, 31);
+}
+.dark-mode .featured-card .content {
+    background: rgb(10, 10, 10);
+}
+.dark-mode .testimonial-box,
+.dark-mode .favourite-stack-box,
+.dark-mode .experience-popup .experience-popup-content-wrap,
+.dark-mode .experience-box,
+.dark-mode .partner-box {
+    border-color: #1d1d1d;
+    background: #0a0a0a;
+}
+.dark-mode .experience-box .experience-button-box .experience-button {
+    background: rgb(13, 13, 13);
+    border: 1px solid rgb(29, 29, 29);
+    transition: .4s;
+    -webkit-transition: .4s;
+    -moz-transition: .4s;
+    -ms-transition: .4s;
+    -o-transition: .4s;
+}
+.dark-mode .experience-box .experience-button-box .experience-button:hover {
+    background: #ffffff;
+}
+.dark-mode .experience-box .experience-button-box .experience-button:hover svg  {
+    color: #0a0a0a;
+}
+.dark-mode .theme-btn3,
+.dark-mode .experience-popup .experience-popup-content-wrap .experience-popup-content .experience-popup-header .price {
+    color: #ffffff;
+    border-color: #ffffff;
+}
+.dark-mode .experience-popup .experience-popup-content-wrap .experience-popup-content .experience-popup-header h3 {
+    border-color: #ffffff1a;
+}
+.dark-mode .experience-popup .experience-popup-content-wrap .experience-popup-features .experience-popup-feature,
+.dark-mode .experience-popup .experience-popup-content-wrap .experience-popup-content p {
+    color: rgba(255, 255, 255, 0.55);
+}
+.dark-mode .theme-btn2 {
+    background: #ffffff;
+    color: #000;
+}
+.dark-mode .experience2-box {
+    border-color: #262626;
+}
+.dark-mode .experience2-box .experience2-box-body p {
+    color: rgba(255, 255, 255, 0.6);
+}
+.dark-mode .favourite-stack-box .content,
+.dark-mode .favourite-stack-box .favourite-stack-box-left {
+    border-color: rgba(255, 255, 255, .06);
+    background: #0d0d0d;
+}
+.dark-mode .favourite-stack-box .content .content-body p {
+    color: rgba(255, 255, 255, 0.5);
+}
+.dark-mode .testimonial-box .testimonial-content p {
+    color: #ffffff;
+}
+.dark-mode .testimonial-box .testimonial-content {
+    background: #0d0d0d;
+    border-color: rgba(255, 255, 255, .1);
+}
+.dark-mode .faq-item:first-of-type, 
+.dark-mode .faq-item:last-of-type, 
+.dark-mode .faq-item {
+    background: rgb(10, 10, 10);
+    border-color: rgb(29, 29, 29) !important;
+}
+.dark-mode .faq-item .accordion-header button:hover:not([aria-expanded=true]) {
+    background: rgb(15, 15, 15);
+}
+.dark-mode .faq-item .accordion-body p {
+    border-color: rgb(38, 38, 38);
+    color: rgba(122, 122, 122, 0.9);
+}
+.dark-mode .faq-item .accordion-header button i {
+    color: rgba(255, 255, 255, 0.6);
+}
+.dark-mode .work-detail-header-infos .work-detail-header-left h1,
+.dark-mode .footer-area .footer-big-text,
+.dark-mode .faq-item .accordion-header button[aria-expanded=true] i {
+    color: #ffffff;
+}
+.dark-mode .copyright #back-to-top::before,
+.dark-mode .social-links li a::before {
+    background: #ffffff;
+}
+.dark-mode .work-detail-header-infos .work-detail-header-left p {
+    color: #a3a3a3;
+}
+.dark-mode .work-detail-header-infos .work-detail-header-right ul li {
+    color: #fff;
+    border-color: rgb(38, 38, 38);
+}
+.dark-mode .work-detail-header-infos .work-detail-header-right ul li span {
+    color: rgb(148, 148, 148);
+}
+.dark-mode .work-detail-header-infos .work-detail-header-right ul li a:hover {
+    color: #ffffff;
+}
+.dark-mode .work-detail-header-infos .work-detail-header-right ul li a::before {
+    background: #fff;
+}
+.dark-mode .work-detail2-content-box {
+    border-color: rgb(38, 38, 38);
+}
+.dark-mode .pricing-box .pricing-box-header h4,
+.dark-mode .pricing-sec .pricing-nav li .nav-link,
+.dark-mode .work-detail2-content-box p {
+    color: #fff;
+}
+.dark-mode .work-detail2-content-box h4 {
+    color: rgba(255, 255, 255, 0.5);
+}
+.dark-mode .pricing-sec .pricing-nav {
+    border-color: #fff;
+}
+.dark-mode .pricing-sec .pricing-nav li .nav-link.active {
+    background: #fff;
+    color: #000;
+}
+.dark-mode .pricing-box {
+    background: rgb(10, 10, 10);
+    border-color: rgba(255, 255, 255, 0.07);
+}
+.dark-mode .pricing-box .pricing-box-header {
+    background: rgb(13, 13, 13);
+    border-color: rgba(255, 255, 255, 0.04);
+}
+.dark-mode .pricing-tooltip .tooltip-btn {
+    color: #fff;
+    background: rgb(10, 10, 10);
+    border-color: rgba(255, 255, 255, 0.07);
+}
+.dark-mode .pricing-tooltip .tooltip-content {
+    background: rgb(10, 10, 10);
+    border-color: rgba(255, 255, 255, 0.07);
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 10px 20px 0px;
+}
+.dark-mode .pricing-box .pricing-box-header .day-revisions > span,
+.dark-mode .pricing-tooltip .tooltip-content p {
+    color: #fff;
+}
+.dark-mode .pricing-tooltip .tooltip-content ul li {
+    color: rgba(255, 255, 255, 0.5);
+}
+.dark-mode .pricing-box .pricing-box-header .day-revisions > span svg {
+    fill: #fff;
+}
+.dark-mode .pricing-box .pricing-box-header .discount {
+    border-color: rgba(255, 255, 255, 0.07);
+}
+.dark-mode .pricing-box .pricing-box-header p,
+.dark-mode .pricing-box .pricing-box-header .discount {
+    color: rgba(255, 255, 255, 0.5);
+}
+.dark-mode .pricing-box .pricing-box-features ul li {
+    color: rgba(255, 255, 255, 0.8);
+}
+.dark-mode .pricing-box .pricing-box-features ul li svg {
+    stroke: #fff;
+}
+.dark-mode .contact-sec .contact-form-wrap .contact-header p {
+    color: rgba(255, 255, 255, 0.5);
+}
+.dark-mode .contact-form #ajax-form textarea, 
+.dark-mode .contact-form #ajax-form input {
+    color: #fff;
+    background: rgb(15, 15, 15);
+}
+.dark-mode .contact-info-box h4 {
+    color: rgb(148, 148, 148);
+}
+.dark-mode .contact-info-box ul li,
+.dark-mode .contact-info-box ul li a {
+    color: #ffffff;
+}
+.dark-mode .contact-info-box ul li a::before {
+    background: #fff;
+}
+.dark-mode .contact-infos-wrap .contact-infos {
+    border-color: rgb(38, 38, 38);
+}
+.dark-mode .work-detail-text-anim-wrap ul li {
+    color: #fff;
+}
+.dark-mode .work-detail-text-anim-wrap ul li span {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+/* ===== Premium Gold Layer (additive only — dark base untouched) ===== */
+.dark-mode {
+    --gold: #d4af37;
+    --gold-soft: #f1d47a;
+    --gold-deep: #8a6d1b;
+    background: #070708;
+}
+.dark-mode .bronx-main {
+    background:
+        radial-gradient(1100px 500px at 50% -8%, rgba(212, 175, 55, 0.10), transparent 60%),
+        #070708;
+}
+/* Primary buttons: rich gold, dark text, soft glow */
+.dark-mode .theme-btn {
+    background: linear-gradient(135deg, #f4dd8b 0%, #d4af37 45%, #a8821f 100%);
+    border-color: rgba(212, 175, 55, 0.85);
+    color: #0b0b0c;
+}
+.dark-mode .theme-btn::before {
+    background: #f7e7a6;
+}
+.dark-mode .theme-btn:hover {
+    color: #0b0b0c;
+    box-shadow: 0 8px 30px rgba(212, 175, 55, 0.35);
+}
+.dark-mode .header-wrap .theme-btn {
+    background: transparent;
+    color: var(--gold-soft);
+    border: 1px solid rgba(212, 175, 55, 0.55);
+}
+.dark-mode .header-wrap .theme-btn::before {
+    background: linear-gradient(135deg, #f4dd8b, #d4af37);
+}
+.dark-mode .header-wrap .theme-btn:hover {
+    color: #0b0b0c;
+}
+/* Availability dot + labels: champagne gold */
+.dark-mode .available-status {
+    color: rgba(241, 212, 122, 0.9);
+}
+.dark-mode .available-status::before {
+    background: var(--gold);
+}
+.dark-mode .available-status::after {
+    border: 1px solid rgba(212, 175, 55, 0.8);
+}
+.dark-mode .section-header p,
+.dark-mode .motivation-sign,
+.dark-mode .project-tech,
+.dark-mode .stack-index {
+    color: var(--gold-soft);
+}
+.dark-mode .stack-index {
+    background: rgba(212, 175, 55, 0.12);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+}
+/* Chips + cards: hairline gold borders */
+.dark-mode .stack-chip {
+    background: #0e0e10;
+    border-color: rgba(212, 175, 55, 0.35);
+    color: #f3e3ac;
+}
+.dark-mode .featured-card,
+.dark-mode .experience-box,
+.dark-mode .favourite-stack-box,
+.dark-mode .testimonial-box,
+.dark-mode .faq-item,
+.dark-mode .experience2-box {
+    border-color: rgba(212, 175, 55, 0.16) !important;
+}
+.dark-mode .common-text-link,
+.dark-mode .social-links li a,
+.dark-mode .copyright #back-to-top {
+    color: var(--gold-soft);
+}
+.dark-mode .common-text-link::before,
+.dark-mode .social-links li a::before,
+.dark-mode .copyright #back-to-top::before,
+.dark-mode .link-with-line::before {
+    background: var(--gold);
+}
+/* Cinematic video frames: thin gold frame + soft glow */
+.dark-mode .full-image-box--cinematic {
+    border: 1px solid rgba(212, 175, 55, 0.28);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(0, 0, 0, 0.6), 0 0 44px rgba(212, 175, 55, 0.10);
+}
+.dark-mode ::selection {
+    background: rgba(212, 175, 55, 0.85);
+    color: #000;
+}
+
+/* ===== # Dark mode: gold luminance refinements ===== */
+/* So the dimmed gold text in the footer/header doesn't look muddy
+   against the near-black base: lift the resting luminance slightly
+   and keep the hover trace crisp. */
+.dark-mode .hero-sec .hero-footer-wrap .hero-footer-right p,
+.dark-mode .hero-sec .hero-role {
+    color: rgba(241, 212, 122, 0.85);
+}
+.dark-mode .hero-sec .hero-footer-wrap .hero-footer-right a,
+.dark-mode .hero-sec .hero-footer-wrap .hero-footer-right button {
+    color: #fff;
+}
+.dark-mode .footer-area .footer-big-text {
+    color: var(--gold-soft);
+}
+.dark-mode .copyright p,
+.dark-mode .social-links li a {
+    color: rgba(241, 212, 122, 0.7);
+}
+
+/* ===== Premium layer part 2: hero marquee, interactions, ice-cyan accents ===== */
+
+/* --- Hero role marquee (base styles live in style.css) --- */
+.dark-mode .hero-sec .hero-role {
+    color: var(--gold-soft);
+}
+.dark-mode .hero-sec .hero-role-marquee__group {
+    color: rgba(255, 255, 255, 0.88);
+}
+.dark-mode .hero-sec .hero-role-sep {
+    color: rgba(212, 175, 55, 0.55);
+}
+
+/* --- Hero readability on the near-black base --- */
+.dark-mode .hero-sub {
+    color: rgba(255, 255, 255, 0.72);
+}
+.dark-mode .available-status {
+    border-color: rgba(241, 212, 122, 0.35);
+    background: rgba(212, 175, 55, 0.06);
+}
+
+/* --- Ghost CTA keeps its outline identity next to the solid gold button --- */
+.dark-mode .theme-btn.theme-btn-ghost {
+    background: transparent;
+    color: var(--gold-soft);
+    border-color: rgba(212, 175, 55, 0.55);
+}
+.dark-mode .theme-btn.theme-btn-ghost::before {
+    background: linear-gradient(135deg, #f4dd8b, #d4af37);
+}
+.dark-mode .theme-btn.theme-btn-ghost:hover {
+    color: #0b0b0c;
+    border-color: rgba(212, 175, 55, 0.85);
+}
+
+/* --- Expertise cards: muted-gold resting outline -> ice-cyan hover,
+       plus-icon ring + spin on hover --- */
+.dark-mode .experience-box {
+    transition: border-color 0.4s ease, box-shadow 0.4s ease, transform 0.4s ease;
+}
+.dark-mode .experience-box:hover {
+    border-color: rgba(155, 234, 242, 0.5) !important;
+    transform: translateY(-4px);
+    box-shadow: 0 24px 56px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(155, 234, 242, 0.22), 0 0 34px rgba(155, 234, 242, 0.12);
+}
+.dark-mode .experience-box:hover .experience-button-box .experience-button {
+    background: rgba(155, 234, 242, 0.14);
+    border-color: rgba(155, 234, 242, 0.6);
+    box-shadow: 0 0 24px rgba(155, 234, 242, 0.22);
+}
+.dark-mode .experience-box:hover .experience-button-box .experience-button svg {
+    transform: rotate(90deg);
+    color: #9beaf2;
+}
+
+/* --- Tech stack card hover: cyan edge glow + JS-driven 3D tilt vars
+       (.tech-card--hovered is toggled from main.js). The resting
+       --tilt is dropped so the card straightens while hovered. --- */
+.dark-mode .stack-card.tech-card--hovered {
+    border-color: rgba(155, 234, 242, 0.7);
+    box-shadow: 0 26px 54px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(155, 234, 242, 0.3), 0 0 30px rgba(155, 234, 242, 0.18);
+    transform: translateY(-8px) perspective(700px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg));
+}
+@media (prefers-reduced-motion: reduce) {
+    .dark-mode .stack-card:hover,
+    .dark-mode .stack-card.tech-card--hovered {
+        transform: rotate(var(--tilt));
+        border-color: rgba(155, 234, 242, 0.6);
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(155, 234, 242, 0.25);
+    }
+    .dark-mode .experience-box:hover {
+        transform: none;
+    }
+}
+
+/* --- Tech strip outer frame: thin gold->cyan border + ambient cyan floor --- */
+.dark-mode .tech-strip-sec {
+    border-top: 1px solid transparent;
+    border-bottom: 1px solid transparent;
+    border-image: linear-gradient(90deg, rgba(212, 175, 55, 0.5), rgba(155, 234, 242, 0.5)) 1;
+}
+.dark-mode .tech-strip-sec::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    background: radial-gradient(65% 60% at 50% 100%, rgba(155, 234, 242, 0.09) 0%, transparent 72%);
+}
+
+/* --- "MY EXPERTISE" heading: cursor-driven gold->ice text fill
+       (gradient position follows --fill-x set from main.js).
+       @supports guards keep the solid white heading in browsers
+       without background-clip:text. --- */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    .dark-mode .experience-sec .section-header h3 .timeline-anim {
+        background-image: linear-gradient(100deg, #f1d47a 0%, #f2ede3 42%, #9beaf2 64%, #f1d47a 100%);
+        background-size: 250% 100%;
+        background-position: var(--fill-x, 55%) center;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        -webkit-text-fill-color: transparent;
+        transition: background-position 0.35s ease;
+    }
+}
+
+/* =====================================================================
+   Cyan cursor spotlight: text inside the cursor ring turns ice-cyan
+   ---------------------------------------------------------------------
+   main.js tags every element that directly holds text with .spot-t.
+   While the #ball ring overlaps one, it adds .spot-on and sets
+   element-local --spot-x / --spot-y / --spot-r from the ring's RENDERED
+   centre and radius (trailing lag, hover scale and border included).
+   The text is then painted through background-clip:text with a
+   hard-edged circle: ice-cyan inside the ring, the element's own colour
+   (currentColor) outside it. Only glyphs are ever coloured: elements
+   with a background of their own (pills, badges) get their text wrapped
+   in a .spot-txt span by main.js, and gold buttons are never tagged.
+   ===================================================================== */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    .dark-mode .spot-t.spot-on {
+        background-image: radial-gradient(circle var(--spot-r) at var(--spot-x) var(--spot-y),
+                #9beaf2 var(--spot-r), currentColor var(--spot-r)) !important;
+        background-size: auto !important;
+        background-position: 0 0 !important;
+        background-repeat: no-repeat !important;
+        background-origin: padding-box !important;
+        -webkit-background-clip: text !important;
+        background-clip: text !important;
+        -webkit-text-fill-color: transparent !important;
+        /* A text-shadow would paint over the clipped colour. */
+        text-shadow: none !important;
+    }
+    /* A nested text element the ring is NOT touching keeps its own
+       colour instead of inheriting the transparent fill of its parent. */
+    .dark-mode .spot-on .spot-t:not(.spot-on) {
+        -webkit-text-fill-color: currentColor;
+    }
+    /* "MY EXPERTISE" already paints a gold->ice gradient through
+       background-clip:text: lay the cyan circle over that gradient. */
+    .dark-mode .experience-sec .section-header h3 .timeline-anim.spot-on {
+        background-image: radial-gradient(circle var(--spot-r) at var(--spot-x) var(--spot-y),
+                #9beaf2 var(--spot-r), transparent var(--spot-r)),
+            linear-gradient(100deg, #f1d47a 0%, #f2ede3 42%, #9beaf2 64%, #f1d47a 100%) !important;
+        background-size: auto, 250% 100% !important;
+        background-position: 0 0, var(--fill-x, 55%) center !important;
+        background-repeat: no-repeat, repeat !important;
+    }
+}
+
+/* --- Expertise popup: restrained gold frame on the card + hairline ice-cyan
+       glow on the image frame (border-box sizing keeps the layout fixed).
+       Consistent with the card language used across the section. --- */
+.dark-mode .experience-popup .experience-popup-content-wrap {
+    border-color: rgba(212, 175, 55, 0.35);
+    box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.10), 0 40px 90px rgba(0, 0, 0, 0.6);
+}
+.dark-mode .experience-popup .experience-popup-content-wrap .experience-popup-img {
+    border: 1px solid rgba(155, 234, 242, 0.28);
+    box-shadow: 0 0 34px rgba(155, 234, 242, 0.08);
+}
+
+/* =====================================================================
+   Premium layer part 3: heading tint, tech-stack cards, cinematic video
+   frames, FAQ, contact links and footer
+   ===================================================================== */
+.dark-mode {
+    --ink-head: #f2ede3;   /* soft ivory for headings (pairs with the gold) */
+    --ice: #9beaf2;
+}
+
+/* --- Headings: soft ivory (body copy keeps its white / grey) --- */
+.dark-mode h1,
+.dark-mode h2,
+.dark-mode h3,
+.dark-mode h4,
+.dark-mode h5,
+.dark-mode h6,
+.dark-mode .section-header2 .title,
+.dark-mode .section-header3 .title,
+.dark-mode .project-sec-night .section-header h3,
+.dark-mode .project-sec-night .section-header h3 span,
+.dark-mode .featured-card .content .title,
+.dark-mode .experience-box h4 > span:last-child,
+.dark-mode .experience2-box .experience2-box-header,
+.dark-mode .faq-item .accordion-header button {
+    color: var(--ink-head);
+}
+/* Availability: title, sub-line and buttons stack (the shared flex row
+   pushed the buttons past the right edge on phones). */
+.dark-mode .availability-sec .section-header3 {
+    flex-direction: column;
+    padding: 0 20px;
+}
+/* Availability sub-line was inheriting the light-theme ink (invisible). */
+.dark-mode .availability-sub {
+    color: rgba(255, 255, 255, 0.62);
+}
+
+/* --- Cursor-following cyan edge light (tech-stack cards, FAQ items).
+       main.js adds .edge-light and sets element-local --ex / --ey on
+       fine pointers; the hover outline itself needs no JS. --- */
+.dark-mode .edge-light::before,
+.dark-mode .edge-light::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+}
+/* Soft wash under the content. */
+.dark-mode .edge-light::before {
+    z-index: -1;
+    background: radial-gradient(420px circle at var(--ex, 50%) var(--ey, 50%), rgba(155, 234, 242, 0.07), transparent 65%);
+}
+/* Bright rim: the same light, cut to a 1px ring. */
+.dark-mode .edge-light::after {
+    z-index: 3;
+    padding: 1px;
+    background: radial-gradient(240px circle at var(--ex, 50%) var(--ey, 50%), rgba(155, 234, 242, 0.95), rgba(155, 234, 242, 0.3) 38%, transparent 70%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask-composite: exclude;
+}
+.dark-mode .edge-light:hover::before,
+.dark-mode .edge-light:hover::after {
+    opacity: 1;
+}
+
+/* --- Technical stack cards --- */
+.dark-mode .favourite-stack-lists {
+    gap: 20px;
+}
+.dark-mode .favourite-stack-box {
+    position: relative;
+    isolation: isolate;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 36px;
+    border-radius: 20px;
+    background:
+        radial-gradient(130% 150% at 0% 0%, rgba(212, 175, 55, 0.075), transparent 42%),
+        radial-gradient(120% 140% at 100% 100%, rgba(155, 234, 242, 0.05), transparent 48%),
+        linear-gradient(160deg, #0f1012 0%, #0a0a0b 55%, #08090a 100%);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+    transition: border-color 0.4s ease, box-shadow 0.4s ease, transform 0.4s cubic-bezier(.2, .7, .3, 1);
+}
+/* Same cyan lighting as the tech cards / expertise cards on hover. */
+.dark-mode .favourite-stack-box:hover {
+    border-color: rgba(155, 234, 242, 0.5) !important;
+    transform: translateY(-4px);
+    box-shadow: 0 26px 56px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(155, 234, 242, 0.22), 0 0 34px rgba(155, 234, 242, 0.12);
+}
+/* Flatten the old box-in-box: index and content sit straight on the card. */
+.dark-mode .favourite-stack-box .favourite-stack-box-left {
+    width: auto;
+    height: auto;
+    border: 0;
+    background: none;
+    overflow: visible;
+}
+.dark-mode .favourite-stack-box .content {
+    flex: 1;
+    min-width: 0;
+    gap: 16px;
+    padding: 2px 0 2px 30px;
+    border: 0;
+    border-left: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 0;
+    background: none;
+}
+.dark-mode .favourite-stack-box .stack-index {
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    font-size: 22px;
+    letter-spacing: 0.04em;
+    background: linear-gradient(150deg, rgba(212, 175, 55, 0.22), rgba(212, 175, 55, 0.04) 70%);
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08), 0 10px 24px rgba(0, 0, 0, 0.35);
+    transition: border-color 0.4s ease, box-shadow 0.4s ease, color 0.4s ease, background 0.4s ease;
+}
+.dark-mode .favourite-stack-box:hover .stack-index {
+    color: #dff9fb;
+    border-color: rgba(155, 234, 242, 0.6);
+    background: linear-gradient(150deg, rgba(155, 234, 242, 0.18), rgba(155, 234, 242, 0.03) 70%);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 0 26px rgba(155, 234, 242, 0.2);
+}
+.dark-mode .favourite-stack-box .content h4 {
+    font-size: 26px;
+    line-height: 1.1;
+    letter-spacing: 0.01em;
+}
+.dark-mode .favourite-stack-box .content .content-body {
+    gap: 16px;
+}
+/* Sub-title becomes a small tracked eyebrow, so the title leads. */
+.dark-mode .favourite-stack-box .content .content-body h4 {
+    font-size: 13px;
+    line-height: 1.2;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    color: rgba(155, 234, 242, 0.75);
+}
+.dark-mode .favourite-stack-box .stack-chip {
+    padding: 8px 16px;
+    background: rgba(255, 255, 255, 0.02);
+    border-color: rgba(212, 175, 55, 0.3);
+    transition: border-color 0.3s ease, background 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+.dark-mode .favourite-stack-box:hover .stack-chip {
+    border-color: rgba(212, 175, 55, 0.45);
+}
+.dark-mode .favourite-stack-box .stack-chip:hover {
+    color: #e6fbfd;
+    border-color: rgba(155, 234, 242, 0.65);
+    background: rgba(155, 234, 242, 0.08);
+    box-shadow: 0 0 18px rgba(155, 234, 242, 0.15);
+    transform: translateY(-2px);
+}
+
+/* --- Cinematic video frames: gold->ice rim, inner vignette, HUD corners
+       and an ambient glow. themescroll.js scrubs the 3D settle / recede,
+       the shade, the HUD and the glow with scroll (both directions). --- */
+/* Kept inside its own section (neighbours paint over anything that spills
+   out) and every gradient fades to 0 inside the box, so no edge shows. */
+.dark-mode .full-image-sec .frame-glow {
+    position: absolute;
+    z-index: 0;
+    left: 50%;
+    top: 0;
+    bottom: 0;
+    width: min(1760px, 100%);
+    transform: translateX(-50%);
+    pointer-events: none;
+    background:
+        radial-gradient(50% 50% at 50% 50%, rgba(155, 234, 242, 0.15), transparent 100%),
+        radial-gradient(26% 30% at 24% 68%, rgba(212, 175, 55, 0.12), transparent 100%),
+        radial-gradient(26% 30% at 76% 32%, rgba(212, 175, 55, 0.09), transparent 100%);
+    opacity: 0.6;
+}
+.dark-mode .full-image-box--cinematic {
+    z-index: 1;
+    border: 0;
+    border-radius: 28px;
+    box-shadow: 0 50px 120px -30px rgba(0, 0, 0, 0.85), 0 0 60px rgba(155, 234, 242, 0.08);
+}
+.dark-mode .full-image-box--cinematic::before,
+.dark-mode .full-image-box--cinematic::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+}
+/* Inner vignette + top sheen. */
+.dark-mode .full-image-box--cinematic::before {
+    z-index: 2;
+    background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.07), transparent 16%),
+        radial-gradient(120% 95% at 50% 50%, transparent 62%, rgba(0, 0, 0, 0.5) 100%);
+}
+/* Rim: gold -> ice -> gold, cut to a 1.5px ring. */
+.dark-mode .full-image-box--cinematic::after {
+    z-index: 4;
+    padding: 1.5px;
+    background: linear-gradient(125deg, rgba(241, 212, 122, 0.95) 0%, rgba(155, 234, 242, 0.2) 30%, rgba(155, 234, 242, 0.95) 55%, rgba(212, 175, 55, 0.25) 80%, rgba(241, 212, 122, 0.9) 100%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    mask-composite: exclude;
+}
+.dark-mode .full-image-box--cinematic .frame-shade {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    background: #000;
+    opacity: 0;
+    pointer-events: none;
+}
+/* HUD corner brackets. */
+.dark-mode .full-image-box--cinematic .frame-hud {
+    --c: rgba(155, 234, 242, 0.85);
+    --l: 28px;
+    --t: 2px;
+    position: absolute;
+    inset: 20px;
+    z-index: 3;
+    pointer-events: none;
+    background:
+        linear-gradient(var(--c), var(--c)) top left / var(--l) var(--t) no-repeat,
+        linear-gradient(var(--c), var(--c)) top left / var(--t) var(--l) no-repeat,
+        linear-gradient(var(--c), var(--c)) top right / var(--l) var(--t) no-repeat,
+        linear-gradient(var(--c), var(--c)) top right / var(--t) var(--l) no-repeat,
+        linear-gradient(var(--c), var(--c)) bottom left / var(--l) var(--t) no-repeat,
+        linear-gradient(var(--c), var(--c)) bottom left / var(--t) var(--l) no-repeat,
+        linear-gradient(var(--c), var(--c)) bottom right / var(--l) var(--t) no-repeat,
+        linear-gradient(var(--c), var(--c)) bottom right / var(--t) var(--l) no-repeat;
+    opacity: 0.7;
+}
+
+/* --- FAQ --- */
+.dark-mode .faq-sec {
+    background: radial-gradient(60% 420px at 50% 0%, rgba(155, 234, 242, 0.05), transparent 70%);
+}
+.dark-mode .faq-sec .faq-wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 40px;
+    gap: 16px;
+}
+.dark-mode .faq-wrap .faq-item {
+    position: relative;
+    isolation: isolate;
+    border-radius: 18px;
+    background: linear-gradient(180deg, #0e0f11, #0a0a0b);
+    transition: border-color 0.4s ease, box-shadow 0.4s ease;
+}
+.dark-mode .faq-wrap .faq-item:hover {
+    border-color: rgba(155, 234, 242, 0.3) !important;
+}
+.dark-mode .faq-wrap .faq-item:has(.accordion-button:not(.collapsed)) {
+    border-color: rgba(155, 234, 242, 0.55) !important;
+    background:
+        radial-gradient(90% 140% at 0% 0%, rgba(155, 234, 242, 0.07), transparent 50%),
+        linear-gradient(180deg, #0f1113, #0a0a0b);
+    box-shadow: 0 24px 56px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(155, 234, 242, 0.2), 0 0 34px rgba(155, 234, 242, 0.1);
+}
+.dark-mode .faq-item .accordion-header button {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 22px 24px 22px 28px;
+    font-size: 19px;
+    line-height: 1.35;
+    letter-spacing: 0.01em;
+    text-align: left;
+}
+.dark-mode .faq-item .accordion-header button:hover:not([aria-expanded=true]) {
+    background: rgba(255, 255, 255, 0.015);
+}
+.dark-mode .faq-item .faq-num {
+    flex: none;
+    width: 34px;
+    font-family: var(--font_instrument);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    color: rgba(241, 212, 122, 0.8);
+    transition: color 0.3s ease;
+}
+.dark-mode .faq-item .faq-q {
+    flex: 1;
+    min-width: 0;
+}
+.dark-mode .faq-item .faq-icon {
+    flex: none;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    background: rgba(255, 255, 255, 0.02);
+    transition: border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+}
+.dark-mode .faq-item .accordion-header button .faq-icon i {
+    position: static;
+    font-size: 20px;
+    color: var(--gold-soft);
+}
+.dark-mode .faq-item .accordion-header button:hover .faq-icon {
+    border-color: rgba(155, 234, 242, 0.55);
+}
+.dark-mode .faq-item .accordion-header button:hover .faq-icon i,
+.dark-mode .faq-item .accordion-header button[aria-expanded=true] .faq-icon i,
+.dark-mode .faq-item .accordion-header button[aria-expanded=true] .faq-num {
+    color: var(--ice);
+}
+.dark-mode .faq-item .accordion-header button[aria-expanded=true] .faq-icon {
+    border-color: rgba(155, 234, 242, 0.7);
+    background: rgba(155, 234, 242, 0.12);
+    box-shadow: 0 0 22px rgba(155, 234, 242, 0.25);
+}
+/* Answer lines up with the question text (28 + 34 + 22). */
+.dark-mode .faq-item .accordion-body {
+    padding: 0 24px 26px 84px;
+}
+.dark-mode .faq-item .accordion-body p {
+    position: relative;
+    border-top: 0;
+    padding-top: 18px;
+    font-size: 18px;
+    line-height: 1.7;
+    letter-spacing: 0.01em;
+    color: rgba(236, 246, 241, 0.66);
+}
+.dark-mode .faq-item .accordion-body p::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(155, 234, 242, 0.45), rgba(212, 175, 55, 0.25) 45%, transparent);
+}
+
+/* --- Contact block under the photo --- */
+.dark-mode .cta-content .cta-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    max-width: 860px;
+}
+.dark-mode .cta-content .cta-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    font-family: var(--font_instrument);
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: 0.28em;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+}
+.dark-mode .cta-content .cta-eyebrow::before,
+.dark-mode .cta-content .cta-eyebrow::after {
+    content: "";
+    width: 40px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.75));
+}
+.dark-mode .cta-content .cta-eyebrow::after {
+    background: linear-gradient(270deg, transparent, rgba(212, 175, 55, 0.75));
+}
+.dark-mode .cta-content .about-bottom-content p.cta-statement {
+    max-width: 820px;
+    margin: 0;
+    font-family: var(--font_instrument);
+    font-size: clamp(26px, 3vw, 40px);
+    font-weight: 600;
+    line-height: 1.22;
+    letter-spacing: -0.01em;
+    color: var(--ink-head);
+}
+.dark-mode .cta-content .cta-statement em {
+    font-style: normal;
+    color: var(--gold-soft);
+}
+.dark-mode .cta-content .cta-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(155, 234, 242, 0.28);
+    font-family: var(--font_instrument);
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 1.3;
+    letter-spacing: 0.04em;
+    color: rgba(225, 246, 248, 0.85);
+}
+.dark-mode .cta-content .cta-status::before {
+    content: "";
+    flex: none;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #6ee7b7;
+    box-shadow: 0 0 0 4px rgba(110, 231, 183, 0.15);
+    animation: ctaPulse 2.4s ease-in-out infinite;
+}
+@keyframes ctaPulse {
+    0%, 100% { box-shadow: 0 0 0 4px rgba(110, 231, 183, 0.15); }
+    50% { box-shadow: 0 0 0 7px rgba(110, 231, 183, 0.05); }
+}
+.dark-mode .cta-sec .social-links--pills {
+    flex-wrap: wrap;
+    gap: 14px;
+}
+.dark-mode .cta-sec .social-links--pills .social-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 20px 13px 18px;
+    border-radius: 999px;
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0));
+    color: #f3e3ac;
+    font-size: 15px;
+    line-height: 1;
+    letter-spacing: 0.12em;
+    transition: border-color 0.35s ease, background 0.35s ease, color 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease;
+}
+.dark-mode .cta-sec .social-links--pills .social-pill::before {
+    display: none;
+}
+.dark-mode .cta-sec .social-links--pills .social-pill i {
+    font-size: 20px;
+}
+.dark-mode .cta-sec .social-links--pills .social-pill .social-pill__arrow {
+    width: 16px;
+    height: 16px;
+    fill: currentColor;
+    transform: rotate(45deg);
+    transition: transform 0.35s ease;
+}
+.dark-mode .cta-sec .social-links--pills .social-pill:hover {
+    color: #e6fbfd;
+    border-color: rgba(155, 234, 242, 0.65);
+    background: rgba(155, 234, 242, 0.08);
+    box-shadow: 0 0 0 1px rgba(155, 234, 242, 0.18), 0 10px 30px rgba(155, 234, 242, 0.12);
+    transform: translateY(-2px);
+}
+.dark-mode .cta-sec .social-links--pills .social-pill:hover .social-pill__arrow {
+    transform: rotate(45deg) translateY(-3px);
+}
+
+/* --- Footer --- */
+.dark-mode .footer-area {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding-top: 90px;
+    background:
+        radial-gradient(60% 70% at 50% 100%, rgba(155, 234, 242, 0.09), transparent 70%),
+        radial-gradient(40% 50% at 12% 100%, rgba(212, 175, 55, 0.08), transparent 70%),
+        radial-gradient(40% 50% at 88% 100%, rgba(212, 175, 55, 0.06), transparent 70%);
+}
+/* Top hairline: gold -> ice. */
+.dark-mode .footer-area::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 40px;
+    right: 40px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(212, 175, 55, 0.55) 25%, rgba(155, 234, 242, 0.6) 75%, transparent);
+}
+/* Big name: gold -> mint -> ice fill that follows the cursor (--fill-x
+   from main.js), like "MY EXPERTISE". */
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+    .dark-mode .footer-area .footer-big-text .footer-name-line {
+        background-image: linear-gradient(100deg, #f1d47a 0%, #f2ede3 38%, #9beaf2 60%, #f1d47a 100%);
+        background-size: 250% 100%;
+        background-position: var(--fill-x, 50%) center;
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        -webkit-text-fill-color: transparent;
+        transition: background-position 0.5s ease;
+    }
+    /* Cursor spotlight on the name: cyan circle over the same gradient. */
+    .dark-mode .footer-area .footer-big-text .footer-name-line.spot-on {
+        background-image: radial-gradient(circle var(--spot-r) at var(--spot-x) var(--spot-y),
+                #9beaf2 var(--spot-r), transparent var(--spot-r)),
+            linear-gradient(100deg, #f1d47a 0%, #f2ede3 38%, #9beaf2 60%, #f1d47a 100%) !important;
+        background-size: auto, 250% 100% !important;
+        background-position: 0 0, var(--fill-x, 50%) center !important;
+        background-repeat: no-repeat, repeat !important;
+    }
+}
+.dark-mode .footer-area .footer-rule {
+    height: 1px;
+    margin: 36px 40px 0;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1) 20%, rgba(155, 234, 242, 0.35) 50%, rgba(255, 255, 255, 0.1) 80%, transparent);
+}
+.dark-mode .footer-area .copyright {
+    gap: 20px;
+    padding: 26px 40px 34px;
+}
+.dark-mode .footer-area .copyright p {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+    font-size: 14px;
+    letter-spacing: 0.14em;
+}
+.dark-mode .footer-area .footer-mail {
+    flex: none;
+    position: relative;
+    padding-bottom: 4px;
+    font-family: var(--font_instrument);
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.2;
+    letter-spacing: 0.04em;
+    color: rgba(236, 246, 241, 0.75);
+    transition: color 0.3s ease;
+}
+.dark-mode .footer-area .footer-mail::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 1px;
+    background: var(--ice);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+}
+.dark-mode .footer-area .footer-mail:hover {
+    color: var(--ice);
+}
+.dark-mode .footer-area .footer-mail:hover::after {
+    transform: scaleX(1);
+}
+.dark-mode .footer-area .copyright .right {
+    flex: 1;
+    width: auto;
+    justify-content: flex-end;
+}
+.dark-mode .footer-area .copyright #back-to-top {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    letter-spacing: 0.14em;
+    color: var(--gold-soft);
+}
+.dark-mode .footer-area .copyright #back-to-top::before {
+    display: none;
+}
+.dark-mode .footer-area .btt-icon {
+    flex: none;
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    transition: border-color 0.35s ease, background 0.35s ease, box-shadow 0.35s ease, transform 0.35s ease, color 0.35s ease;
+}
+.dark-mode .footer-area .btt-icon svg {
+    width: 18px;
+    height: 18px;
+    fill: currentColor;
+}
+.dark-mode .footer-area #back-to-top:hover .btt-icon {
+    color: var(--ice);
+    border-color: rgba(155, 234, 242, 0.7);
+    background: rgba(155, 234, 242, 0.1);
+    box-shadow: 0 0 22px rgba(155, 234, 242, 0.25);
+    transform: translateY(-3px);
+}
+
+/* --- Download CV: same gold-outline pill as "Get in touch", plus a
+       download glyph that dips on hover. --- */
+.dark-mode .theme-btn.cv-btn {
+    gap: 10px;
+}
+.dark-mode .theme-btn.cv-btn svg {
+    flex: none;
+    width: 18px;
+    height: 18px;
+    transition: transform 0.3s ease;
+}
+.dark-mode .theme-btn.cv-btn:hover svg {
+    transform: translateY(2px);
+}
+
+/* --- Tablet / mobile --- */
+@media (max-width: 809px) {
+    .dark-mode .favourite-stack-box {
+        align-items: stretch;
+        gap: 18px;
+        padding: 22px;
+    }
+    .dark-mode .favourite-stack-box .favourite-stack-box-left {
+        align-self: flex-start;
+    }
+    .dark-mode .favourite-stack-box .stack-index {
+        width: 52px;
+        height: 52px;
+        border-radius: 14px;
+        font-size: 18px;
+    }
+    .dark-mode .favourite-stack-box .content {
+        padding: 18px 0 0;
+        border-left: 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.07);
+    }
+    .dark-mode .favourite-stack-box .content h4 {
+        font-size: 22px;
+    }
+    .dark-mode .full-image-box--cinematic {
+        border-radius: 18px;
+    }
+    .dark-mode .full-image-box--cinematic .frame-hud {
+        --l: 18px;
+        inset: 12px;
+    }
+    .dark-mode .faq-sec .faq-wrap {
+        padding: 0 20px;
+        gap: 12px;
+    }
+    .dark-mode .faq-item .accordion-header button {
+        gap: 14px;
+        padding: 18px 16px 18px 18px;
+        font-size: 16px;
+    }
+    .dark-mode .faq-item .faq-num {
+        width: 24px;
+        font-size: 12px;
+    }
+    .dark-mode .faq-item .faq-icon {
+        width: 36px;
+        height: 36px;
+    }
+    .dark-mode .faq-item .accordion-header button .faq-icon i {
+        font-size: 16px;
+    }
+    .dark-mode .faq-item .accordion-body {
+        padding: 0 18px 20px;
+    }
+    .dark-mode .faq-item .accordion-body p {
+        font-size: 16px;
+    }
+    .dark-mode .cta-content .cta-eyebrow {
+        gap: 10px;
+        font-size: 12px;
+        letter-spacing: 0.16em;
+    }
+    .dark-mode .cta-content .cta-eyebrow::before,
+    .dark-mode .cta-content .cta-eyebrow::after {
+        width: 18px;
+    }
+    .dark-mode .cta-sec .social-links--pills {
+        flex-direction: row;
+        justify-content: center;
+        gap: 10px;
+    }
+    /* The name breaks onto two big lines instead of being clipped. */
+    .dark-mode .footer-area .footer-big-text {
+        font-size: clamp(48px, 16vw, 96px);
+        line-height: 0.95;
+    }
+    .dark-mode .footer-area .footer-big-text .footer-name-line {
+        white-space: normal;
+    }
+    .dark-mode .footer-area {
+        padding-top: 50px;
+    }
+    .dark-mode .footer-area .footer-rule {
+        margin: 26px 20px 0;
+    }
+    .dark-mode .footer-area .copyright {
+        gap: 16px;
+        padding: 24px 20px 48px;
+    }
+    .dark-mode .footer-area .copyright p {
+        text-align: center;
+    }
+    .dark-mode .footer-area .copyright .right {
+        justify-content: center;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .dark-mode .favourite-stack-box:hover {
+        transform: none;
+    }
+    .dark-mode .cta-content .cta-status::before {
+        animation: none;
+    }
+}
+
+/* =====================================================================
+   Premium layer part 4: project cards, View Details, project popup
+   image, expertise popup backdrop
+   ===================================================================== */
+
+/* --- Project cards --- */
+.dark-mode .project-sec-night .featured-card {
+    --cover-glow: rgba(155, 234, 242, 0.14);
+    isolation: isolate;
+    border-radius: 22px;
+    background: linear-gradient(180deg, #0e0f11 0%, #0a0a0b 100%);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+    transition: transform 0.45s cubic-bezier(.2, .7, .3, 1), border-color 0.4s ease, box-shadow 0.4s ease;
+}
+/* Same cyan lighting as the other cards on hover. */
+.dark-mode .project-sec-night .featured-card:hover {
+    border-color: rgba(155, 234, 242, 0.5) !important;
+    transform: translateY(-6px);
+    box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(155, 234, 242, 0.22), 0 0 40px rgba(155, 234, 242, 0.12);
+}
+/* Per-project ambient glow behind the cover. */
+.dark-mode .project-sec-night .featured-card:nth-child(1) { --cover-glow: rgba(46, 160, 100, 0.24); }   /* InterviewPilot */
+.dark-mode .project-sec-night .featured-card:nth-child(2) { --cover-glow: rgba(108, 92, 231, 0.26); }   /* LibVerse */
+.dark-mode .project-sec-night .featured-card:nth-child(3) { --cover-glow: rgba(249, 115, 22, 0.22); }   /* Mosaiq QR Studio */
+.dark-mode .project-sec-night .project-cover .project-cover-box {
+    background:
+        radial-gradient(80% 75% at 50% 62%, var(--cover-glow), transparent 70%),
+        linear-gradient(180deg, #0c0d10 0%, #08090b 100%);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+/* No "</>" watermark over the screenshots; only a soft fade at the foot. */
+.dark-mode .project-sec-night .project-cover-box::after {
+    content: none;
+}
+.dark-mode .project-sec-night .project-cover-box::before {
+    background: linear-gradient(180deg, transparent 64%, rgba(8, 8, 10, 0.5) 100%);
+}
+/* Covers fill the card edge to edge at every width (no side gaps). */
+.dark-mode .project-sec-night .project-cover-box .project-cover-img {
+    background: transparent;
+    padding: 0;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 0.6s cubic-bezier(.2, .7, .3, 1);
+}
+.dark-mode .project-sec-night .project-cover-box .project-cover-img--art {
+    object-position: center;
+}
+/* One 2:1 cover box at every width: close to both the 16:9 artwork and the
+   ~2.15:1 screenshots, so filling edge to edge only trims a sliver. */
+.dark-mode .project-sec-night .featured-card .img-box.project-cover-box {
+    height: auto;
+    min-height: 0;
+    aspect-ratio: 2 / 1;
+}
+.dark-mode .project-sec-night .project-cover-box .project-cover-img {
+    object-position: center;
+}
+.dark-mode .project-sec-night .featured-card:hover .img-box img {
+    transform: scale(1.04);
+}
+.dark-mode .project-sec-night .project-cover-box .project-cover-index {
+    position: absolute;
+    top: 18px;
+    left: 18px;
+    z-index: 3;
+    padding: 7px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    line-height: 1;
+    letter-spacing: 0.2em;
+    color: var(--gold-soft);
+    background: rgba(10, 10, 12, 0.6);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+}
+.dark-mode .project-sec-night .featured-card .content {
+    gap: 20px;
+    padding: 26px 28px 28px;
+    align-items: flex-end;
+    background: transparent;
+}
+.dark-mode .project-sec-night .featured-card .content .left {
+    gap: 10px;
+}
+.dark-mode .project-sec-night .featured-card .content .title {
+    font-size: 22px;
+    letter-spacing: 0.02em;
+}
+.dark-mode .project-sec-night .featured-card .content .subtitle {
+    font-size: 17px;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.62);
+}
+.dark-mode .project-sec-night .project-tech {
+    margin-top: 4px;
+    font-size: 13px;
+    line-height: 1.7;
+    letter-spacing: 0.14em;
+    color: rgba(241, 212, 122, 0.85);
+}
+.dark-mode .project-sec-night .featured-card .content .date {
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    background: transparent;
+    font-size: 13px;
+    line-height: 1;
+    letter-spacing: 0.14em;
+    color: rgba(241, 212, 122, 0.85);
+}
+
+/* --- View Details: gold-outline pill like the other gold buttons; the
+       gold fill rises on hover (no white flash, label never disappears). --- */
+.dark-mode .project-view-details {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 18px 13px 22px;
+    border-radius: 999px;
+    border: 1px solid rgba(212, 175, 55, 0.55);
+    background: transparent;
+    color: var(--gold-soft);
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    transition: color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+}
+.dark-mode .project-view-details::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    border-radius: inherit;
+    background: linear-gradient(135deg, #f4dd8b 0%, #d4af37 55%, #a8821f 100%);
+    transform: translateY(102%);
+    transition: transform 0.35s cubic-bezier(.2, .7, .3, 1);
+}
+.dark-mode .project-view-details:hover,
+.dark-mode .project-view-details:focus-visible {
+    color: #0b0b0c;
+    background: transparent;
+    border-color: rgba(212, 175, 55, 0.9);
+    box-shadow: 0 8px 28px rgba(212, 175, 55, 0.28);
+    outline: none;
+}
+.dark-mode .project-view-details:hover::before,
+.dark-mode .project-view-details:focus-visible::before {
+    transform: translateY(0);
+}
+.dark-mode .project-view-details .pvd-arrow {
+    flex: none;
+    width: 16px;
+    height: 16px;
+    transition: transform 0.35s ease;
+}
+.dark-mode .project-view-details:hover .pvd-arrow {
+    transform: translateX(3px);
+}
+
+/* --- Project popup: framed image on top, close button clear of it --- */
+.dark-mode .project-detail-popup .project-detail-content-wrap {
+    width: 980px;
+    padding: 72px 52px 48px;
+    border-radius: 24px;
+    border-color: rgba(212, 175, 55, 0.22);
+    background: linear-gradient(180deg, rgba(16, 17, 20, 0.95), rgba(10, 10, 12, 0.95));
+    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.6), 0 0 60px rgba(155, 234, 242, 0.06);
+}
+.dark-mode .project-detail-popup .close-project-detail-btn {
+    top: 14px;
+    right: 14px;
+}
+.dark-mode .project-detail-media {
+    position: relative;
+    height: clamp(200px, 36vh, 380px);
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background:
+        radial-gradient(80% 80% at 50% 55%, rgba(155, 234, 242, 0.08), transparent 70%),
+        #0b0d11;
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.45);
+}
+.dark-mode .project-detail-media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 14px;
+}
+.dark-mode .project-detail-media.is-art img {
+    object-fit: cover;
+    padding: 0;
+}
+
+/* Popup highlights: compact list with gold ticks. */
+.dark-mode .project-detail-points[hidden] {
+    display: none;
+}
+.dark-mode .project-detail-points {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    gap: 10px;
+}
+.dark-mode .project-detail-points li {
+    position: relative;
+    padding-left: 26px;
+    font-size: 15px;
+    line-height: 1.55;
+    color: rgba(236, 246, 241, 0.72);
+}
+.dark-mode .project-detail-points li::before {
+    content: "";
+    position: absolute;
+    left: 2px;
+    top: 0.45em;
+    width: 12px;
+    height: 7px;
+    border-left: 2px solid var(--gold-soft);
+    border-bottom: 2px solid var(--gold-soft);
+    transform: rotate(-45deg);
+}
+
+/* --- Expertise popup: the card's image, blurred full-screen behind the
+       card (set from main.js); everything fades out again on close. --- */
+.dark-mode .experience-popup {
+    display: flex;
+    background: rgba(5, 6, 8, 0.3);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.45s ease, visibility 0s linear 0.45s;
+}
+.dark-mode .experience-popup.active {
+    opacity: 1;
+    visibility: visible;
+    transition: opacity 0.45s ease;
+}
+.dark-mode .experience-popup .experience-popup-backdrop {
+    position: fixed;
+    inset: -60px;
+    z-index: 0;
+    pointer-events: none;
+    background-color: #070708;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    filter: blur(40px) saturate(130%) brightness(0.5);
+    transform: scale(1.1);
+}
+.dark-mode .experience-popup .experience-popup-backdrop::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(120% 120% at 50% 45%, rgba(6, 7, 9, 0.15) 0%, rgba(4, 5, 7, 0.78) 100%);
+}
+.dark-mode .experience-popup .experience-popup-content-wrap {
+    position: relative;
+    z-index: 1;
+    background: rgba(10, 11, 13, 0.88);
+    box-shadow: 0 40px 100px rgba(0, 0, 0, 0.55), 0 0 60px rgba(155, 234, 242, 0.06);
+    transform: translateY(28px) scale(0.98);
+    transition: transform 0.5s cubic-bezier(.2, .7, .3, 1);
+}
+.dark-mode .experience-popup.active .experience-popup-content-wrap {
+    transform: none;
+}
+.dark-mode .experience-popup .experience-popup-content-wrap .experience-popup-img {
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.5);
+}
+.dark-mode .experience-popup .experience-popup-img img {
+    transition: opacity 0.35s ease;
+}
+.dark-mode .experience-popup .experience-popup-img img.is-swapping {
+    opacity: 0;
+}
+
+@media (max-width: 809px) {
+    .dark-mode .project-detail-popup .project-detail-content-wrap {
+        padding: 64px 20px 28px;
+    }
+    .dark-mode .project-detail-media {
+        height: min(30vh, 240px);
+    }
+    /* Phones: text first, then the year + View Details row. */
+    .dark-mode .project-sec-night .featured-card .content {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 22px 20px 24px;
+    }
+    .dark-mode .project-sec-night .featured-card .content .left {
+        padding-right: 0;
+    }
+    .dark-mode .project-sec-night .featured-card .content .right {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .dark-mode .project-sec-night .featured-card:hover {
+        transform: none;
+    }
+    .dark-mode .experience-popup .experience-popup-content-wrap,
+    .dark-mode .experience-popup.active .experience-popup-content-wrap {
+        transform: none;
+        transition: none;
+    }
+}

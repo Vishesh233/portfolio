@@ -1,0 +1,1184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- ===== Meta ===== -->
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- ===== Favicon ===== -->
+    <link rel="icon" type="image/x-icon" href="./assets/imgs/favicon.png">
+
+    <!-- ===== Title ===== -->
+    <title>Vishesh Khanna &mdash; AI Engineer | LLM Applications &amp; Full-Stack Development</title>
+    <meta name="description" content="Vishesh Khanna — AI Engineer building LLM-powered applications and full-stack products with Python, Next.js, Node.js and the Gemini API.">
+
+    <!-- ===== LineAwesome ===== -->
+    <link rel="stylesheet"
+        href="https://maxst.icons8.com/vue-static/landings/line-awesome/line-awesome/1.3.0/css/line-awesome.min.css">
+
+
+    <!-- ===== Fonts ===== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Inter+Tight:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <!-- ===== Stylesheet ===== -->
+    <link rel="stylesheet" href="./assets/css/bootstrap.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css?v=4">
+    <link rel="stylesheet" href="./assets/css/dark-mode.css?v=17">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+</head>
+
+<body class="dark-mode">
+    <!-- ===== Magic Cursor Start ===== -->
+    <div id="magic-cursor">
+        <div id="ball"></div>
+    </div>
+    <!-- ===== Magic Cursor End ===== -->
+
+
+    <!-- ===== Loader Start ===== -->
+    <div class="preloader-wrap">
+        <div class="loader">
+            <img src="./assets/imgs/loader-2.gif" alt="loader">
+        </div>
+    </div>
+    <!-- ===== Loader End ===== -->
+
+
+    <!-- ===== Main Start ===== -->
+    <main class="bronx-main home-page">
+
+        <!-- ===== Popup Menu Start ===== -->
+        <div class="popup-menu-wrap">
+            <div class="popup-menu-header">
+                <div class="local-temperature">
+                    <a href="index.html"><span>Local/</span><span id="coordinates"></span></a>
+                </div>
+
+                <div class="popup-menu-close-btn">
+                    <div class="icon">
+                        <svg width="24px" height="24px" stroke-width="1.5" viewBox="0 0 24 24" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" color="rgba(214, 214, 215, 0.7)">
+                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor" stroke-linecap="round"
+                                stroke-linejoin="round"></path>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="right text-right">
+                    <a href="contact.html" class="theme-btn">Schedule a call</a>
+                </div>
+            </div>
+            <div class="popup-menu">
+                <nav>
+                    <ul>
+                        <li class="active">
+                            <a href="#home">
+                                <span class="count">(1)</span>
+                                <span>Home</span>
+                                <span>Home</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#about">
+                                <span class="count">(2)</span>
+                                <span>About</span>
+                                <span>About</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#expertise">
+                                <span class="count">(3)</span>
+                                <span>EXPERTISE</span>
+                                <span>EXPERTISE</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#projects">
+                                <span class="count">(4)</span>
+                                <span>Projects</span>
+                                <span>Projects</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#experience">
+                                <span class="count">(5)</span>
+                                <span>Experience</span>
+                                <span>Experience</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#contact">
+                                <span class="count">(6)</span>
+                                <span>Contact</span>
+                                <span>Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="popup-menu-footer">
+                <div class="copyright">
+                    <p>&copy;2026 VISHESH KHANNA</p>
+
+                    <ul class="social-links">
+                        <li>
+                            <a href="https://github.com/Vishesh233" target="_blank">GitHub <svg xmlns="http://www.w3.org/2000/svg"
+                                    focusable="false" viewBox="0 0 24 24" color="rgb(29, 29, 31)">
+                                    <path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z">
+                                    </path>
+                                </svg></a>
+                        </li>
+                        <li>
+                            <a href="https://www.linkedin.com/in/vishesh-khanna-210361252/" target="_blank">LinkedIn <svg xmlns="http://www.w3.org/2000/svg"
+                                    focusable="false" viewBox="0 0 24 24" color="rgb(29, 29, 31)">
+                                    <path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z">
+                                    </path>
+                                </svg></a>
+                        </li>
+                        <li>
+                            <a href="#contact">Contact <svg xmlns="http://www.w3.org/2000/svg"
+                                    focusable="false" viewBox="0 0 24 24" color="rgb(29, 29, 31)">
+                                    <path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z">
+                                    </path>
+                                </svg></a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+        <!-- ===== Popup Menu End ===== -->
+
+        <!-- ===== Smooth Scroll Start ===== -->
+        <div id="smooth-wrapper">
+            <div id="smooth-content">
+
+
+                <!-- ===== Hero Section Start ===== -->
+                <section class="hero-sec" id="home">
+
+                    <!-- ===== Header Start ===== -->
+                    <header class="header-wrap scroll-animation" data-animation="slide_up">
+                        <div class="custom-row">
+
+                            <!-- ===== Local Time ===== -->
+                            <div class="header-local-time-box">
+                                <a href="index.html"><span>Local/</span></a>
+                                <span id="realtime">00:00</span>
+                            </div>
+
+                            <!-- ===== Humberg Menu ===== -->
+                            <div class="header-middle">
+                                <div class="humberg-menu">
+                                    <a href="contact.html">
+                                        <?xml version="1.0" encoding="UTF-8"?>
+                                        <svg width="30px" height="30px" viewBox="0 0 24 24" stroke-width="1.5" fill="none" xmlns="http://www.w3.org/2000/svg" color="#000000">
+                                            <path d="M9 9L13.5 12L18 9" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                            <path d="M3 13.5H5" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                            <path d="M1 10.5H5" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                                            <path d="M5 7.5V7C5 5.89543 5.89543 5 7 5H20C21.1046 5 22 5.89543 22 7V17C22 18.1046 21.1046 19 20 19H7C5.89543 19 5 18.1046 5 17V16.5" stroke="#000000" stroke-width="1.5" stroke-linecap="round"></path>
+                                        </svg>
+                                    </a>
+
+                                </div>
+                            </div>
+
+                            <!-- ===== Header Contact Button ===== -->
+                            <div class="header-right">
+                                <a href="#contact" class="theme-btn">Get in touch</a>
+                            </div>
+
+                        </div>
+                    </header>
+                    <!-- ===== Header End ===== -->
+
+
+                    <!-- ===== Hero Section Content Start ===== -->
+                    <div class="hero-sec-content">
+                        <span class="available-status">
+                            OPEN TO AI ENGINEER ROLES
+                        </span>
+
+                        <h1>
+                            <span><span class="timeline-anim scroll-animation" data-animation="slide_down">VISHESH</span></span>
+                            <span><span class="timeline-anim scroll-animation" data-animation="slide_down">KHANNA</span></span>
+                        </h1>
+                        <p class="hero-sub">B.Tech Computer Science graduate (2026) building LLM-powered apps with Python, Next.js and Node.js, including an AI interview-prep platform using the Gemini API.</p>
+                        <div class="hero-cta-row">
+                            <a href="#projects" class="theme-btn">View my work</a>
+                            <a href="#contact" class="theme-btn theme-btn-ghost">Get in touch</a>
+                        </div>
+                    </div>
+                    <!-- ===== Hero Section Content End ===== -->
+
+
+                    <!-- ===== Hero Footer Start ===== -->
+                    <div class="hero-footer-wrap scroll-from-bottom">
+                        <div class="hero-role-marquee" role="marquee" aria-label="Role and technical skills">
+                            <div class="hero-role-marquee__track">
+                                <div class="hero-role-marquee__group">
+                                    <span class="hero-role">AI Engineer</span>
+                                    <span class="hero-role-sep" aria-hidden="true">•</span>
+                                    <span>Next.js</span>
+                                    <span class="hero-role-sep" aria-hidden="true">•</span>
+                                    <span>Node.js</span>
+                                    <span class="hero-role-sep" aria-hidden="true">•</span>
+                                    <span>Gemini API</span>
+                                    <span class="hero-role-sep" aria-hidden="true">•</span>
+                                    <span>MongoDB</span>
+                                    <span class="hero-role-sep" aria-hidden="true">•</span>
+                                    <span>Python</span>
+                                    <span class="hero-role-sep" aria-hidden="true">•</span>
+                                </div>
+                                <div class="hero-role-marquee__group" aria-hidden="true">
+                                    <span class="hero-role">AI Engineer</span>
+                                    <span class="hero-role-sep" aria-hidden="true">•</span>
+                                    <span>Next.js</span>
+                                    <span class="hero-role-sep" aria-hidden="true">•</span>
+                                    <span>Node.js</span>
+                                    <span class="hero-role-sep" aria-hidden="true">•</span>
+                                    <span>Gemini API</span>
+                                    <span class="hero-role-sep" aria-hidden="true">•</span>
+                                    <span>MongoDB</span>
+                                    <span class="hero-role-sep" aria-hidden="true">•</span>
+                                    <span>Python</span>
+                                    <span class="hero-role-sep" aria-hidden="true">•</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- ===== Hero Footer End ===== -->
+
+                </section>
+                <!-- ===== Hero Section End ===== -->
+
+                <!-- ===== Full Image Start ===== -->
+                <div class="full-image-sec pt-30">
+                    <div class="full-image-box full-image-box--hero" data-scale-from="1.1">
+                        <img class="scaleDown" src="./assets/imgs/vishesh.jpg" alt="Vishesh Khanna — AI Engineer" fetchpriority="high" decoding="async">
+                    </div>
+                </div>
+                <!-- ===== Full Image End ===== -->
+
+
+                <!-- ===== Featured Work Start ===== -->
+                <section class="featured-work-sec project-sec-night" id="projects">
+                    <div class="section-header">
+                        <div class="left">
+                            <h3>
+                                <span><span class="timeline-anim scroll-animation" data-animation="slide_down">SELECTED</span></span>
+                                <span><span class="timeline-anim scroll-animation" data-animation="slide_down">PROJECTS</span></span>
+                            </h3>
+                        </div>
+                        <div class="right">
+                            <p>A selection of AI, full-stack and Python projects — LLM-powered products, authenticated web apps and a published desktop app. Code-first, practical software.</p>
+                        </div>
+                    </div>
+
+                    <div class="featured-work-lists">
+                        <!-- Featured Cart : InterviewPilot -->
+                        <div class="featured-card project-cover">
+                            <div class="img-box project-cover-box project-cover-1">
+                                <img class="project-cover-img" src="./assets/imgs/projects/interviewpilot.png.png" alt="InterviewPilot — AI interview preparation platform" loading="lazy" decoding="async">
+                                <span class="project-cover-index">01</span>
+                            </div>
+                            <div class="content">
+                                <div class="left">
+                                    <p class="title">InterviewPilot</p>
+                                    <p class="subtitle">AI interview-preparation platform — turns a job description into a personalized prep kit with questions, a study schedule and flashcards, plus an AI mock interviewer.</p>
+                                    <p class="project-tech">Next.js &middot; Node.js &middot; Express &middot; MongoDB &middot; Gemini API</p>
+                                </div>
+                                <div class="right">
+                                    <span class="date">2025</span>
+                                    <button type="button" class="project-view-details"
+                                        data-title="InterviewPilot"
+                                        data-desc="Full-stack AI interview-preparation platform (Next.js, Node.js, Gemini API) that turns a job description into a personalized prep kit with questions, a study schedule and flashcards. LLM prompts use schema-validated structured output, with retries and a multi-model fallback to keep kit generation working (~20–35s) during free-tier API outages. Includes an AI mock interviewer with follow-up questions, feedback and a topic-wise report card, with grading prompts designed to resist prompt injection. Rate limiting, CORS and Helmet, tests and an evaluation script; Lighthouse 100 in all four categories."
+                                        data-stack="Next.js, Node.js, Express.js, MongoDB, Gemini API, Prompt Engineering"
+                                        data-github="https://github.com/Vishesh233/InterviewPilot"
+                                        data-demo="">View Details<svg class="pvd-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Featured Cart : LibVerse -->
+                        <div class="featured-card project-cover">
+                            <div class="img-box project-cover-box project-cover-2">
+                                <img class="project-cover-img project-cover-img--art" src="./assets/imgs/projects/libverse-hero.webp" alt="LibVerse — Smart Library Management System, student, librarian and admin portals" loading="lazy" decoding="async">
+                                <span class="project-cover-index">02</span>
+                            </div>
+                            <div class="content">
+                                <div class="left">
+                                    <p class="title">LibVerse</p>
+                                    <p class="subtitle">Full-stack library system with Student, Librarian and Admin portals — issue, renewal, reservations and fines for a 500+ book catalogue, JWT / Google OAuth / OTP login, QR library cards and book recommendations.</p>
+                                    <p class="project-tech">React &middot; Node.js &middot; Express &middot; MongoDB &middot; JWT &middot; 200+ tests</p>
+                                </div>
+                                <div class="right">
+                                    <span class="date">2025</span>
+                                    <button type="button" class="project-view-details"
+                                        data-title="LibVerse: Smart Library Management System"
+                                        data-desc="Full-stack library system with Student, Librarian and Admin portals: borrowing, renewals, reservations with 48-hour holds, fines and waivers, QR scan desk and signed library cards, analytics and reports, and explainable AI book picks. Pick a role and explore, no sign-up needed."
+                                        data-stack="React, Vite, Tailwind CSS, Node.js, Express, MongoDB, Mongoose, Flask, scikit-learn, JWT, Jest, GitHub Actions, Vercel, Render, MongoDB Atlas"
+                                        data-points="Atomic stock updates so two librarians can’t over-issue a book|Google sign-in, email OTP login and email verification|Flask + TF-IDF recommendations with automatic fallback|200+ Jest/pytest tests and GitHub Actions CI|Isolated demo database that resets every 6 hours"
+                                        data-github="https://github.com/Vishesh233/LibVerse"
+                                        data-demo="https://lib-verse.vercel.app/demo">View Details<svg class="pvd-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- Featured Cart : Mosaiq QR Studio -->
+                        <div class="featured-card project-cover">
+                            <div class="img-box project-cover-box project-cover-3">
+                                <img class="project-cover-img project-cover-img--art" src="./assets/imgs/projects/mosaiq-qr-studio-ember.png" alt="Mosaiq QR Studio — splash artwork, Ember palette" loading="lazy" decoding="async">
+                                <span class="project-cover-index">03</span>
+                            </div>
+                            <div class="content">
+                                <div class="left">
+                                    <p class="title">Mosaiq QR Studio</p>
+                                    <p class="subtitle">Windows desktop app published on the Microsoft Store — QR generator with custom styles, logo, PNG/SVG/PDF export and CSV bulk creation (up to 1,000 codes), plus an OpenCV scanner.</p>
+                                    <p class="project-tech">Python &middot; CustomTkinter &middot; OpenCV &middot; MSIX</p>
+                                </div>
+                                <div class="right">
+                                    <span class="date">2024</span>
+                                    <button type="button" class="project-view-details"
+                                        data-title="Mosaiq QR Studio"
+                                        data-desc="Windows desktop app in Python (CustomTkinter) with a modular, object-oriented design, published on the Microsoft Store (MSIX) with package size cut by 28%. QR generator with custom styles, logo and PNG/SVG/PDF export, CSV bulk creation (up to 1,000 codes), and an OpenCV scanner for webcam, file, clipboard and screen input."
+                                        data-stack="Python, CustomTkinter, OpenCV, MSIX, QR generation, QR scanning"
+                                        data-github="https://github.com/Vishesh233/Mosaiq-QR-Studio"
+                                        data-image="./assets/imgs/projects/mosaiq-qr-studio-ultraviolet.png"
+                                        data-demo="">View Details<svg class="pvd-arrow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </section>
+                <!-- ===== Featured Work End ===== -->
+
+
+                <!-- ===== About Start ===== -->
+                <section class="about-sec" id="about">
+                    <div class="section-header2">
+                        <h3 class="title sticky-statement2 scroll-animation" data-animation="slide_and_scale">
+                            <span class="transform-anim"><span class="timeline-anim scroll-animation" data-animation="slide_down">MORE ABOUT</span></span>
+                            <span class="transform-anim"><span class="timeline-anim scroll-animation" data-animation="slide_down">VISHESH©</span></span>
+                        </h3>
+                    </div>
+
+                    <div class="about-bottom-content-wrap">
+                        <div class="img-box">
+                            <div class="img-box-inner">
+                                <img data-jarallax-element="-20 0" src="./assets/imgs/street/about.jpg" alt="Street-view render — developer at work in the city" onerror="this.onerror=null;this.src='./assets/imgs/vishesh.jpg'">
+                            </div>
+                        </div>
+                        <div class="about-bottom-content">
+                            <div>
+                                <h4>I'M AN AI ENGINEER BUILDING LLM-POWERED APPS <br>AND FULL-STACK PRODUCTS.</h4>
+                            </div>
+                            <p>I'm a B.Tech Computer Science graduate (2026) building LLM-powered apps with Python, Next.js and Node.js, including an AI interview-prep platform on the Gemini API. I also build full-stack products with React, Express and MongoDB, and recently shipped a 30+ page Next.js site for an architectural lighting studio. I'm looking for an AI engineer role to learn and contribute.</p>
+                            <p class="responsive-mode">I build LLM-powered apps and full-stack products with Python, Next.js and Node.</p>
+                            <div class="about-cta-row"><a href="#projects" class="theme-btn">View my work</a> <a href="#contact" class="theme-btn theme-btn-ghost">Get in touch</a> <a href="./assets/Vishesh-Khanna-CV.pdf" class="theme-btn theme-btn-ghost cv-btn" download="Vishesh-Khanna-CV.pdf" target="_blank" rel="noopener">Download CV<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 4v11m0 0l-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg></a></div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== About End ===== -->
+
+                <!-- ===== Tech Strip Start ===== -->
+                <div class="tech-strip-sec" role="group" aria-label="Technical stack">
+                    <div class="stack-marquee">
+                        <ul class="stack-marquee__track">
+                    <li class="stack-marquee__group">
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/java.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">Java</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/python.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">Python</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/javascript.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/html5.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">HTML5</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/css3.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">CSS3</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/react.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">React</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/nodejs.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">Node.js</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/express.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">Express.js</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/mongodb.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">MongoDB</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/mysql.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">MySQL</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/opencv.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">OpenCV</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/customtkinter.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">CustomTkinter</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/git.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">Git</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/github.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">GitHub</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/npm.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">npm</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/postman.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">Postman</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/vscode.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">VS Code</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/intellij.svg" alt="" width="128" height="128" decoding="async">
+                                <span class="stack-card__name">IntelliJ IDEA</span>
+                            </div>
+                        </div>
+                    </li>
+                    <li class="stack-marquee__group stack-marquee__group--clone" aria-hidden="true">
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/java.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">Java</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/python.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">Python</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/javascript.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">JavaScript</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/html5.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">HTML5</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/css3.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">CSS3</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/react.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">React</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/nodejs.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">Node.js</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/express.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">Express.js</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/mongodb.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">MongoDB</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/mysql.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">MySQL</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/opencv.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">OpenCV</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/customtkinter.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">CustomTkinter</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/git.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">Git</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/github.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">GitHub</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/npm.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">npm</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/postman.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">Postman</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/vscode.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">VS Code</span>
+                            </div>
+                        </div>
+                        <div class="stack-card">
+                            <div class="stack-card__inner">
+                                <img class="stack-card__logo" src="./assets/imgs/stack/intellij.svg" alt="" width="128" height="128" loading="lazy" decoding="async">
+                                <span class="stack-card__name">IntelliJ IDEA</span>
+                            </div>
+                        </div>
+                    </li>
+                        </ul>
+                    </div>
+                </div>
+                <!-- ===== Tech Strip End ===== -->
+
+
+                <!-- ===== Experience Start ===== -->
+                <section class="experience-sec expertise-spot" id="expertise">
+                    <div class="section-header">
+                        <div class="left">
+                            <h3>
+                                <span><span class="timeline-anim scroll-animation" data-animation="slide_down">MY</span></span>
+                                <span><span class="timeline-anim scroll-animation" data-animation="slide_down">EXPERTISE</span></span>
+                            </h3>
+                        </div>
+                    </div>
+
+                    <!-- ==== Experience lists ==== -->
+                    <div class="experience-list-wrap">
+                        <div class="experience-lists">
+                            <div class="experience-box">
+                                <div class="experience-button-box">
+                                    <a href="#" class="experience-button">
+                                        <svg width="18px" height="18px" stroke-width="1.5" viewBox="0 0 24 24"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg"
+                                            color="rgba(214, 214, 215, 0.7)">
+                                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor"
+                                                stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <h4>
+                                    <span>(1)</span>
+                                    <span>FULL-STACK DEVELOPMENT</span>
+                                </h4>
+                                <p>End-to-end web apps with React or Next.js frontends, Node/Express backends and MongoDB — deployed on Vercel, Render, Cloudflare and MongoDB Atlas.</p>
+                            </div>
+                            <div class="experience-box">
+                                <div class="experience-button-box">
+                                    <a href="#" class="experience-button">
+                                        <svg width="18px" height="18px" stroke-width="1.5" viewBox="0 0 24 24"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg"
+                                            color="rgba(214, 214, 215, 0.7)">
+                                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor"
+                                                stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <h4>
+                                    <span>(2)</span>
+                                    <span>REACT.JS</span>
+                                </h4>
+                                <p>Component-based UIs with React and Next.js — routing, state management, REST API integration, SEO and responsive layouts.</p>
+                            </div>
+                            <div class="experience-box">
+                                <div class="experience-button-box">
+                                    <a href="#" class="experience-button">
+                                        <svg width="18px" height="18px" stroke-width="1.5" viewBox="0 0 24 24"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg"
+                                            color="rgba(214, 214, 215, 0.7)">
+                                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor"
+                                                stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <h4>
+                                    <span>(3)</span>
+                                    <span>NODE.JS + EXPRESS</span>
+                                </h4>
+                                <p>building REST APIs, middleware and routing with Express — structured,
+                                    maintainable backend code.</p>
+                            </div>
+                        </div>
+
+                        <div class="experience-lists2">
+                            <div class="experience-box">
+                                <div class="experience-button-box">
+                                    <a href="#" class="experience-button">
+                                        <svg width="18px" height="18px" stroke-width="1.5" viewBox="0 0 24 24"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg"
+                                            color="rgba(214, 214, 215, 0.7)">
+                                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor"
+                                                stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <h4>
+                                    <span>(4)</span>
+                                    <span>DATABASES</span>
+                                </h4>
+                                <p>Data modelling and persistence with MongoDB and MySQL — schemas, queries,
+                                    CRUD and practical database design.</p>
+                            </div>
+                            <div class="experience-box">
+                                <div class="experience-button-box">
+                                    <a href="#" class="experience-button">
+                                        <svg width="18px" height="18px" stroke-width="1.5" viewBox="0 0 24 24"
+                                            fill="none" xmlns="http://www.w3.org/2000/svg"
+                                            color="rgba(214, 214, 215, 0.7)">
+                                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor"
+                                                stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <h4>
+                                    <span>(5)</span>
+                                    <span>REST APIS & AUTHENTICATION</span>
+                                </h4>
+                                <p>Secure APIs with JWT, Google OAuth and email OTP login, role-based access (RBAC), rate limiting, CORS and Helmet.</p>
+                            </div>
+                            <div class="experience-box">
+                                <div class="experience-button-box">
+                                    <a href="#contact" class="experience-button">
+                                        <svg width="18px" height="18px" stroke-width="1.5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" color="rgba(214, 214, 215, 0.7)">
+                                            <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <h4>
+                                    <span>(6)</span>
+                                    <span>AI &amp; LLM ENGINEERING</span>
+                                </h4>
+                                <p>Gemini API integration, prompt design with schema-validated output, multi-model fallbacks, evaluation scripts and prompt-injection-resistant grading.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== Experience End ===== -->
+
+
+                <!-- ===== Motivation Start ===== -->
+                <section class="motivation-sec">
+                    <div class="custom-row">
+                        <div class="left">
+                            <h3>APPROACH</h3>
+                        </div>
+                        <div class="right">
+                            <div class="motivation-content">
+                                <p>I care about AI features that are <i>"reliable, tested and useful"</i> — structured LLM output, graceful fallbacks when models fail, and interfaces people can understand. I like taking a feature from idea to a deployed application.</p>
+                                <p>Most of my work is Python and full-stack JavaScript: Next.js or React on the frontend, Node.js and Express on the backend, MongoDB or MySQL for data, the Gemini API for LLM features, and JWT-based authentication where it matters.</p>
+                                <p class="motivation-sign">— Vishesh Khanna, AI Engineer</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== Motivation End ===== -->
+
+                <!-- ===== Full Image Start ===== -->
+                <div class="full-image-sec">
+                    <span class="frame-glow" aria-hidden="true"></span>
+                    <div class="full-image-box full-image-box--cinematic" data-scale-from="1">
+                        <video class="scaleDown" poster="./assets/imgs/video-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Full-stack development showreel">
+                            <source src="./assets/videos/video.mp4" type="video/mp4">
+                            Your browser does not support embedded videos.
+                        </video>
+                        <span class="frame-shade" aria-hidden="true"></span>
+                        <span class="frame-hud" aria-hidden="true"></span>
+                    </div>
+                </div>
+                <!-- ===== Full Image End ===== -->
+
+
+                <!-- ===== Experience2 Start ===== -->
+                <section class="experience2-sec sticky-elem-sec expertise-spot" id="experience">
+                    <div class="custom-row">
+                        <div class="left">
+                            <h3 class="sticky-statement">EXPERIENCE<br>& EDUCATION</h3>
+                        </div>
+
+                        <div class="right">
+                            <div class="experience2-lists">
+
+                                <div class="experience2-box">
+                                    <div class="experience2-box-header">
+                                        ADLS — ARCHITECTURAL DESIGN &amp; LIGHTING STUDIO, GURGAON
+                                    </div>
+                                    <div class="experience2-box-body">
+                                        <h4>WEB DEVELOPER &amp; DESIGNER (FREELANCE) <span>OCT 2026 – NOV 2026</span></h4>
+                                        <p>Designed and built a responsive 30+ page website (adls.co.in) with Next.js and TypeScript, hosted on Cloudflare with GitHub auto-deployments. Built a spam-protected enquiry form (Cloudflare Worker, Turnstile, Email Routing), set up domain, DNS, SSL and email, and implemented SEO (sitemap, metadata, structured data, Search Console) plus a consent-based cookie manager with Google Analytics 4.</p>
+                                    </div>
+                                </div>
+
+                                <div class="experience2-box">
+                                    <div class="experience2-box-header">
+                                        COLLEGE OF ENGINEERING ROORKEE
+                                    </div>
+                                    <div class="experience2-box-body">
+                                        <h4>B.TECH COMPUTER SCIENCE ENGINEERING <span>2022 – 2026</span></h4>
+                                        <p>Relevant coursework: Data Structures and Algorithms (DSA), Operating Systems, Database Management Systems (DBMS). Focused on LLM applications, full-stack development and practical software engineering.</p>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== Experience2 End ===== -->
+
+
+                <!-- ===== Favourite Stack Start ===== -->
+                <section class="favourite-stack-sec sticky-elem-sec expertise-spot" id="stack">
+                    <div class="custom-row">
+                        <div class="left">
+                            <h3 class="sticky-statement4">
+                                TECHNICAL<br>
+                                STACK
+                            </h3>
+                        </div>
+                        <div class="right">
+                            <div class="favourite-stack-lists">
+<div class="favourite-stack-box"><div class="favourite-stack-box-left"><div class="stack-index">01</div></div><div class="content"><h4>LANGUAGES</h4><div class="content-body"><h4>CORE PROGRAMMING</h4><p class="stack-chips"><span class="stack-chip">Java</span><span class="stack-chip">JavaScript / ES6+</span><span class="stack-chip">TypeScript</span><span class="stack-chip">Python</span><span class="stack-chip">HTML5</span><span class="stack-chip">CSS3</span></p></div></div></div>
+<div class="favourite-stack-box"><div class="favourite-stack-box-left"><div class="stack-index">02</div></div><div class="content"><h4>FRONTEND</h4><div class="content-body"><h4>INTERFACES &amp; INTEGRATION</h4><p class="stack-chips"><span class="stack-chip">React.js</span><span class="stack-chip">Next.js</span><span class="stack-chip">Tailwind CSS</span><span class="stack-chip">Responsive Design</span><span class="stack-chip">SEO</span></p></div></div></div>
+<div class="favourite-stack-box"><div class="favourite-stack-box-left"><div class="stack-index">03</div></div><div class="content"><h4>BACKEND</h4><div class="content-body"><h4>APIS &amp; AUTH</h4><p class="stack-chips"><span class="stack-chip">Node.js</span><span class="stack-chip">Express.js</span><span class="stack-chip">REST APIs</span><span class="stack-chip">JWT</span><span class="stack-chip">RBAC</span></p></div></div></div>
+<div class="favourite-stack-box"><div class="favourite-stack-box-left"><div class="stack-index">04</div></div><div class="content"><h4>DATABASES</h4><div class="content-body"><h4>PERSISTENCE</h4><p class="stack-chips"><span class="stack-chip">MongoDB</span><span class="stack-chip">MySQL</span></p></div></div></div>
+<div class="favourite-stack-box"><div class="favourite-stack-box-left"><div class="stack-index">05</div></div><div class="content"><h4>TOOLS</h4><div class="content-body"><h4>WORKFLOW</h4><p class="stack-chips"><span class="stack-chip">Git</span><span class="stack-chip">GitHub</span><span class="stack-chip">Postman</span><span class="stack-chip">GitHub Actions</span><span class="stack-chip">Cloudflare</span><span class="stack-chip">Vercel</span><span class="stack-chip">Jest</span><span class="stack-chip">MSIX</span><span class="stack-chip">npm</span><span class="stack-chip">VS Code</span></p></div></div></div>
+<div class="favourite-stack-box"><div class="favourite-stack-box-left"><div class="stack-index">06</div></div><div class="content"><h4>AI &amp; LLM</h4><div class="content-body"><h4>MODELS, PROMPTS &amp; VISION</h4><p class="stack-chips"><span class="stack-chip">Gemini API</span><span class="stack-chip">LLM Integration</span><span class="stack-chip">Prompt Engineering</span><span class="stack-chip">Output Validation</span><span class="stack-chip">Model Evaluation</span><span class="stack-chip">OpenCV</span><span class="stack-chip">CustomTkinter</span></p></div></div></div>
+                            
+
+                            </div>
+                        </div>
+                    </div>
+
+                </section>
+                <!-- ===== Favourite Stack End ===== -->
+
+
+                <!-- ===== Awards Start ===== -->
+                <section class="awards-sec experience2-sec sticky-elem-sec expertise-spot" id="certifications">
+                    <div class="custom-row">
+                        <div class="left">
+                            <h3 class="sticky-statement3">CERTIFI-<br>CATIONS</h3>
+                        </div>
+
+                        <div class="right">
+                            <div class="experience2-lists">
+
+                                <div class="experience2-box awards-box">
+                                    <div class="experience2-box-header">
+                                        IBM
+                                    </div>
+                                    <div class="experience2-box-body">
+                                        <h4>GENERATIVE AI FUNDAMENTALS <span>2024</span></h4>
+                                        <p>Foundations of generative AI — concepts, models and practical applications.
+                                            Issued by IBM.</p>
+                                    </div>
+                                </div>
+
+                                <div class="experience2-box awards-box">
+                                    <div class="experience2-box-header">
+                                        JPMORGAN CHASE
+                                    </div>
+                                    <div class="experience2-box-body">
+                                        <h4>SOFTWARE ENGINEERING VIRTUAL EXPERIENCE <span>2024</span></h4>
+                                        <p>Hands-on virtual experience covering practical software engineering workflows
+                                            and financial-technology problem solving.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== Awards End ===== -->
+
+
+                <!-- ===== Availability Start ===== -->
+                <section class="testimonial-sec availability-sec">
+                    <div class="section-header3">
+                        <h3 class="title">
+                            <span>OPEN TO</span>
+                            <span>AI ENGINEER ROLES</span>
+                        </h3>
+                        <p class="availability-sub">LLM applications · Full-stack development · Python, Next.js, Node.js, Gemini API.</p>
+                        <div class="hero-cta-row hero-cta-center">
+                            <a href="#projects" class="theme-btn">View my work</a>
+                            <a href="#contact" class="theme-btn theme-btn-ghost">Get in touch</a>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== Availability End ===== -->
+
+                <!-- ===== Full Image Start ===== -->
+                <div class="full-image-sec">
+                    <span class="frame-glow" aria-hidden="true"></span>
+                    <div class="full-image-box full-image-box--cinematic" data-scale-from="1">
+                        <video class="scaleDown" poster="./assets/imgs/gemini-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Generative network animation">
+                            <source src="./assets/videos/gemini_generated_video_loop.mp4" type="video/mp4">
+                            Your browser does not support embedded videos.
+                        </video>
+                        <span class="frame-shade" aria-hidden="true"></span>
+                        <span class="frame-hud" aria-hidden="true"></span>
+                    </div>
+                </div>
+                <!-- ===== Full Image End ===== -->
+
+
+                <!-- ===== FAQ Start ===== -->
+                <section class="faq-sec">
+                    <div class="section-header3">
+                        <h3 class="title">
+                            <span><span class="timeline-anim scroll-animation" data-animation="slide_down">FREQUENTLY</span></span>
+                            <span><span class="timeline-anim scroll-animation" data-animation="slide_down">ASKED QUESTIONS</span></span>
+                        </h3>
+                    </div>
+
+                    <div class="accordion faq-wrap" id="accordionExample">
+                        <div class="accordion-item faq-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                    <span class="faq-num" aria-hidden="true">01</span>
+                                    <span class="faq-q">WHAT KIND OF SOFTWARE DO YOU BUILD?</span>
+                                    <span class="faq-icon" aria-hidden="true"><i class="las la-plus"></i></span>
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>I build LLM-powered applications (an AI interview-prep platform on the Gemini API), full-stack web apps with authentication and databases, and a Python desktop app published on the Microsoft Store.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item faq-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    <span class="faq-num" aria-hidden="true">02</span>
+                                    <span class="faq-q">WHAT IS YOUR CORE TECH STACK?</span>
+                                    <span class="faq-icon" aria-hidden="true"><i class="las la-plus"></i></span>
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>Python, Next.js, Node.js, Express and MongoDB, with the Gemini API for LLM features — plus TypeScript, React, MySQL, JWT, Git/GitHub Actions, Cloudflare, Vercel and Jest in my daily workflow.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item faq-item">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    <span class="faq-num" aria-hidden="true">03</span>
+                                    <span class="faq-q">WHERE CAN I SEE YOUR CODE?</span>
+                                    <span class="faq-icon" aria-hidden="true"><i class="las la-plus"></i></span>
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>In the Selected Projects section above and on my GitHub. InterviewPilot, LibVerse and Mosaiq QR Studio are real applications with tests, authentication and deployments — not mockups.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item faq-item">
+                            <h2 class="accordion-header" id="headingFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                    <span class="faq-num" aria-hidden="true">04</span>
+                                    <span class="faq-q">HOW DO YOU APPROACH A NEW FEATURE?</span>
+                                    <span class="faq-icon" aria-hidden="true"><i class="las la-plus"></i></span>
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>I start from the data model and API contract, then build the UI on top — for LLM features I add structured output validation, retries and fallbacks, plus tests and evaluation scripts so it works end to end, not just on the happy path.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item faq-item">
+                            <h2 class="accordion-header" id="headingFive">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                    <span class="faq-num" aria-hidden="true">05</span>
+                                    <span class="faq-q">DO YOU WORK WITH AUTHENTICATION?</span>
+                                    <span class="faq-icon" aria-hidden="true"><i class="las la-plus"></i></span>
+                                </button>
+                            </h2>
+                            <div id="collapseFive" class="accordion-collapse collapse" aria-labelledby="headingFive"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>Yes. I have built JWT, Google OAuth and email OTP login with role-based access (Student, Librarian, Admin), plus rate limiting, an audit log, CORS and Helmet hardening.</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item faq-item">
+                            <h2 class="accordion-header" id="headingSix">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                                    <span class="faq-num" aria-hidden="true">06</span>
+                                    <span class="faq-q">WHAT TOOLS DO YOU USE DAY TO DAY?</span>
+                                    <span class="faq-icon" aria-hidden="true"><i class="las la-plus"></i></span>
+                                </button>
+                            </h2>
+                            <div id="collapseSix" class="accordion-collapse collapse" aria-labelledby="headingSix"
+                                data-bs-parent="#accordionExample">
+                                <div class="accordion-body">
+                                    <p>Git, GitHub Actions, Postman, Jest, VS Code, Cloudflare and Vercel — plus CustomTkinter and OpenCV for Python desktop work.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== FAQ End ===== -->
+
+
+                <!-- ===== CTA Start ===== -->
+                <section class="cta-sec" id="contact">
+                    <div class="section-header2">
+                        <h3 class="title">
+                            <span>LET'S WORK</span>
+                            <span>TOGETHER</span>
+                        </h3>
+                        <a href="mailto:visheshkhanna2345@gmail.com" class="theme-btn">GET IN TOUCH</a>
+                    </div>
+
+                    <div class="cta-content about-bottom-content-wrap">
+                        <div class="img-box">
+                            <div class="img-box-inner">
+                                <img data-jarallax-element="-20 0" src="./assets/imgs/street/cta.jpg" alt="Night city street render — let's build something" onerror="this.onerror=null;this.src='./assets/imgs/vishesh.jpg'">
+                            </div>
+                        </div>
+                        <div class="about-bottom-content">
+                            <div class="cta-intro">
+                                <span class="cta-eyebrow">AI Engineer</span>
+                                <p class="cta-statement">Focused on <em>LLM apps</em>, <em>Python</em>, <em>Next.js</em>, <em>Node.js</em> and the <em>Gemini API</em>.</p>
+                                <span class="cta-status">Open to AI engineer roles and practical project work</span>
+                            </div>
+                            <ul class="social-links social-links--pills">
+                                <li>
+                                    <a class="social-pill" href="https://github.com/Vishesh233" target="_blank" rel="noopener"><i class="lab la-github" aria-hidden="true"></i><span>GitHub</span><svg class="social-pill__arrow" xmlns="http://www.w3.org/2000/svg" focusable="false" viewBox="0 0 24 24"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"></path></svg></a>
+                                </li>
+                                <li>
+                                    <a class="social-pill" href="https://www.linkedin.com/in/vishesh-khanna-210361252/" target="_blank" rel="noopener"><i class="lab la-linkedin-in" aria-hidden="true"></i><span>LinkedIn</span><svg class="social-pill__arrow" xmlns="http://www.w3.org/2000/svg" focusable="false" viewBox="0 0 24 24"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"></path></svg></a>
+                                </li>
+                                <li>
+                                    <a class="social-pill" href="mailto:visheshkhanna2345@gmail.com"><i class="las la-envelope" aria-hidden="true"></i><span>Email</span><svg class="social-pill__arrow" xmlns="http://www.w3.org/2000/svg" focusable="false" viewBox="0 0 24 24"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"></path></svg></a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+                <!-- ===== CTA End ===== -->
+
+
+                <!-- ===== Footer Start ===== -->
+                <footer class="footer-area">
+                    <div class="footer-big-text">
+                        <span class="timeline-anim scroll-animation footer-name-line" data-animation="slide_down">VISHESH KHANNA</span>
+                    </div>
+                    <div class="footer-rule" aria-hidden="true"></div>
+                    <div class="copyright">
+                        <p>&copy;2026 VISHESH KHANNA</p>
+                        <a class="footer-mail" href="mailto:visheshkhanna2345@gmail.com">visheshkhanna2345@gmail.com</a>
+                        <div class="right">
+                            <a href="#" id="back-to-top">GO BACK TO TOP<span class="btt-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" focusable="false"><path d="M4 12l1.41 1.41L11 7.83V20h2V7.83l5.58 5.59L20 12l-8-8-8 8z"></path></svg></span></a>
+                        </div>
+                    </div>
+                </footer>
+                <!-- ===== Footer End ===== -->
+
+            </div>
+        </div>
+        <!-- ===== Smooth Scroll End ===== -->
+
+
+        <!-- ===== Experience Popup Start ===== -->
+        <div class="experience-popup expertise-spot">
+            <div class="experience-popup-backdrop" aria-hidden="true"></div>
+            <div class="experience-popup-content-wrap">
+                
+                <div class="close-experience-popup-btn" role="button" tabindex="0" aria-label="Close expertise popup">
+                    <svg width="24px" height="24px" stroke-width="1.5" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg" color="rgba(214, 214, 215, 0.7)">
+                        <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round"></path>
+                    </svg>
+                </div>
+
+                <div class="experience-popup-content">
+                    <div class="experience-popup-header">
+                        <span class="price">AI + FULL-STACK</span>
+                        <h3>SOFTWARE ENGINEERING</h3>
+                    </div>
+                    <p>LLM-powered apps, full-stack web apps and REST APIs —<br> clean, tested, working software.</p>
+                    <div class="experience-popup-features">
+                        <h4>KEY FEATURES</h4>
+                        <div class="experience-popup-feature-lists">
+                            <div class="experience-popup-feature">
+                                <span>(1)</span> Gemini API + LLM applications
+                            </div>
+                            <div class="experience-popup-feature">
+                                <span>(2)</span> Next.js / React + Node.js apps
+                            </div>
+                            <div class="experience-popup-feature">
+                                <span>(3)</span> REST APIs, JWT auth + MongoDB
+                            </div>
+                        </div>
+                    </div>
+                    <div class="experience-popup-btns">
+                        <a href="#projects" class="theme-btn2">View my work</a>
+                        <a href="mailto:visheshkhanna2345@gmail.com" class="theme-btn3">E-Mail</a>
+                    </div>
+                </div>
+                <div class="experience-popup-img">
+                    <img src="./assets/imgs/exp-popup.jpeg" alt="experience">
+                </div>
+            </div>
+        </div>
+        <!-- ===== Experience Popup End ===== -->
+
+        <!-- ===== Project Detail Popup Start ===== -->
+        <div class="project-detail-popup" role="dialog" aria-modal="true" aria-labelledby="project-detail-title">
+            <div class="project-detail-backdrop" aria-hidden="true"></div>
+            <div class="project-detail-content-wrap">
+                <button type="button" class="close-project-detail-btn" aria-label="Close project details">
+                    <svg width="24px" height="24px" stroke-width="1.5" viewBox="0 0 24 24" fill="none"
+                        xmlns="http://www.w3.org/2000/svg" color="rgba(214, 214, 215, 0.7)">
+                        <path d="M6 12h6m6 0h-6m0 0V6m0 6v6" stroke="currentColor" stroke-linecap="round"
+                            stroke-linejoin="round"></path>
+                    </svg>
+                </button>
+                <div class="project-detail-content">
+                    <div class="project-detail-media" id="project-detail-media">
+                        <img id="project-detail-img" src="data:," alt="" decoding="async">
+                    </div>
+                    <span class="project-detail-year" id="project-detail-year"></span>
+                    <h3 id="project-detail-title"></h3>
+                    <p class="project-detail-desc" id="project-detail-desc"></p>
+                    <ul class="project-detail-points" id="project-detail-points" hidden></ul>
+                    <div class="project-detail-stack-label">Tech Stack</div>
+                    <div class="project-detail-stack" id="project-detail-stack"></div>
+                    <div class="project-detail-btns">
+                        <a class="project-detail-github" id="project-detail-github" href="#" target="_blank" rel="noopener noreferrer" style="display:none">
+                            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+                            GitHub
+                        </a>
+                        <a class="project-detail-demo" id="project-detail-demo">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                            Live Demo
+                            <span class="project-detail-soon">Soon</span>
+                        </a>
+                    </div>
+                    <p class="project-detail-note" id="project-detail-note" style="display:none">CASE STUDY SOON</p>
+                </div>
+            </div>
+        </div>
+        <!-- ===== Project Detail Popup End ===== -->
+
+    </main>
+    <!-- ===== Main End ===== -->
+
+
+
+
+    <!-- ===== Scripts ===== -->
+    <script src="./assets/js/jquery.js"></script>
+    <script src="./assets/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/gsap.min.js"></script>
+    <script src="./assets/js/ScrollTrigger.min.js"></script>
+    <script src="./assets/js/ScrollToPlugin.min.js"></script>
+
+    <script src="./assets/js/ScrollSmoother.min.js"></script>
+    <script src="./assets/js/SplitText.min.js"></script>
+    <script src="./assets/js/jarallax.js"></script>
+    <script src="./assets/js/jarallax-element.min.js"></script>
+    <script src="./assets/js/main.js?v=6"></script>
+    <script src="./assets/js/themescroll.js?v=2"></script>
+</body>
+
+</html>
