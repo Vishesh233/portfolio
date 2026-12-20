@@ -1620,3 +1620,6 @@
     aspect-ratio: 1170 / 1282;
 }
 .full-image-sec .full-image-box--hero img { object-fit: cover; object-position: 50% 50%; }
+
+/* Contact page: the header-only hero must not take a full screen. */
+.hero-sec.hero-sec3 { min-height: 0; height: auto; }
