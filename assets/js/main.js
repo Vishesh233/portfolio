@@ -518,6 +518,8 @@ $(function () {
         }
         if (pdDemo) {
             const demoSpan = pdDemo.querySelector('.project-detail-soon');
+            const demoLabel = document.getElementById('project-detail-demo-label');
+            if (demoLabel) demoLabel.textContent = btn.dataset.demoLabel || 'Live Demo';
             if (demo) {
                 pdDemo.href = demo;
                 pdDemo.target = '_blank';
